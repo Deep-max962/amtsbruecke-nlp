@@ -8,6 +8,10 @@
 
 > Student project. Not a service of the City of Munich. Always check the linked official page.
 
+[![Amtsbrücke explainer video (83 s)](media/video_thumbnail.png)](media/Amtsbruecke_explainer.mp4)
+
+**▶ [Watch the 83-second explainer video](media/Amtsbruecke_explainer.mp4)**: the problem, a recorded example run, the measured results and the limits.
+
 > **About this repository:** this is a project overview page. The full source code, experiment scripts and data package are shared team work and include content crawled from stadt.muenchen.de (© City of Munich). They are not published here until the whole team has agreed to a public release and the rights to the crawled page content are clear. Because of this, the project cannot be reproduced from this repository alone.
 
 ---
@@ -89,6 +93,47 @@ Settings and thresholds were chosen on development questions, not on the test qu
 - **Robustness tests** and an **error analysis** of the failures.
 - **Answer checks:** abstention on questions the site cannot answer and on off-topic questions, and a small blind comparison (20 questions) of answers with general-purpose chatbots.
 
+## Measured results
+
+All numbers below come from the team's result files and the final notebook. English questions are the City's German test questions machine-translated with OPUS-MT.
+
+**Retrieval on the whole 2026 site (1,714 documents, 332 test questions), nDCG@10**
+
+| Method | German question | English question |
+|---|---|---|
+| BM25 (keyword search) | 0.554 | 0.002 |
+| BM25 on the English question translated back to German | n/a | 0.278 |
+| Qwen3-Embedding-0.6B, zero-shot | 0.715 | 0.441 |
+| Qwen3-Embedding-0.6B, fine-tuned on German questions + English translations | 0.661 | 0.537 |
+| **Final system** (7 lists, RRF, Qwen3-Reranker-4B) | n/a | **0.643** |
+
+With the final system, the right page is among the first three results for **69.9 %** of English test questions (Recall@3). On the smaller S-MTEB setting (105 passages, 356 questions) the final system reaches nDCG@10 **0.911** for English questions.
+
+**Statistical tests** (paired bootstrap over test questions, 95 % confidence intervals, Holm correction for multiple comparisons; whole site, English questions, round 1):
+
+| Comparison | Difference in nDCG@10 | 95 % CI | Significant after Holm |
+|---|---|---|---|
+| Fusion vs best single list | +0.091 | [+0.063, +0.120] | yes |
+| Reranker vs fusion (round 1) | −0.065 | [−0.102, −0.027] | yes: the round-1 reranker made whole-site results **worse** |
+| Fine-tuned vs zero-shot encoder | +0.096 | [+0.064, +0.128] | yes |
+| Round-1 final system vs zero-shot pipeline | +0.014 | [−0.005, +0.031] | no |
+
+These findings shaped round 2: more lists, a larger reranker and a different fusion constant, chosen on development questions.
+
+**Answers on the whole site (332 English test questions), round 1 → round 2**
+
+| Measure | Round 1 | Round 2 |
+|---|---|---|
+| Useful reply (right page among the shown links, or a supported answer) | 38.3 % | 69.9 % |
+| Answers without valid support | 21.1 % | 0.0 % |
+| Answers given without the user asking for a draft | 13.0 % | 0.3 % |
+
+Round 2 is much safer, but it rarely answers on its own: it mostly shows pages and offers drafts marked as unchecked.
+
+**Small chatbot comparison** (20 test questions, graded blind by one AI model): the Amtsbrücke draft was correct 13 times and wrong 3 times; the best general chatbot answering from memory was correct 7 times and wrong 7 times. This is an indication, not a measurement.
+
+Sources: `results/s6/main_table.csv`, `results/s6/key_tests.csv`, `results/s7/metrics_s7.csv`, `results/s8/s8_full_comparison.csv`, `results/chat_compare/tally.json` in the team's project files (not published here, see below).
+
 ## My contribution
 
 This was a 3-member team project. My part was the evaluation side:
@@ -101,6 +146,13 @@ This was a 3-member team project. My part was the evaluation side:
 
 The other parts of the system, such as the question sets, the data collection, fine-tuning, the answer model and the app, were built by my teammates.
 
+## Reproducibility and code status
+
+- **What is public here:** this overview, the diagram and the explainer video.
+- **What is not public yet:** the team's code (pipeline, Gradio app, experiment scripts, notebook) and data package. Publishing them needs the agreement of all three team members and a licence choice, which have not been given yet.
+- **City page content:** the crawled text of stadt.muenchen.de cannot be redistributed without the City's consent (its terms of use require consent for reuse in other publications). A future code release would include the crawler scripts instead, so authorised users can rebuild the corpus themselves.
+- **Checks already done on the private code (24 Dec 2026):** the app's unit tests pass (22 passed, 12 skipped because they need the search index built from the crawled pages), and the final notebook re-runs end to end on a CPU in a clean environment with identical outputs, when the full data package is present.
+
 ## Limitations
 
 - The English test questions are machine translations of the City's German questions; questions written by real users may be harder.
@@ -111,7 +163,7 @@ The other parts of the system, such as the question sets, the data collection, f
 - A verified quote proves the evidence exists, not that the English answer is perfect.
 - The system only knows what the City's service pages say. It gives no legal advice.
 - The live demo runs only during demonstrations; at other times the website shows recorded example answers.
-- This repository does not contain the code or data, so the results cannot be reproduced from it alone (see the note at the top).
+- This repository does not contain the code or data, so the results cannot be reproduced from it alone (see "Reproducibility and code status").
 
 ## Possible future work
 
@@ -124,4 +176,5 @@ The other parts of the system, such as the question sets, the data collection, f
 - Course: Natural Language Processing, SRH University, Munich campus.
 - Open models: Qwen3-Embedding-0.6B, Qwen3-Reranker, Qwen3-1.7B (Apache 2.0), BGE-M3, OPUS-MT en-de (CC BY 4.0).
 - Questions: `it-at-m/LHM-Dienstleistungen-QA`, City of Munich (MIT licence).
+- Video: made separately from the team's original film; it quotes one sentence from the City page "Wohnsitzanmeldung" with credit, and uses only text and graphics created for it.
 - Page content © Landeshauptstadt München, used for non-commercial course research. Not affiliated with the City of Munich.
