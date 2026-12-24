@@ -8,9 +8,11 @@
 
 > Student project. Not a service of the City of Munich. Always check the linked official page.
 
-[![Amtsbrücke explainer video (83 s)](media/video_thumbnail.png)](media/Amtsbruecke_explainer.mp4)
+**▶ 83-second explainer video**: the problem, a recorded example run, the measured results and the limits (no sound; all information is on screen).
 
-**▶ [Watch the 83-second explainer video](media/Amtsbruecke_explainer.mp4)**: the problem, a recorded example run, the measured results and the limits.
+https://github.com/user-attachments/assets/dc40132e-a3c6-4914-a023-2e8789c76616
+
+<sub>If the player does not load, download the file: [media/Amtsbruecke_explainer.mp4](media/Amtsbruecke_explainer.mp4).</sub>
 
 > **About this repository:** this is a project overview page. The full source code, experiment scripts and data package are shared team work and include content crawled from stadt.muenchen.de (© City of Munich). They are not published here until the whole team has agreed to a public release and the rights to the crawled page content are clear. Because of this, the project cannot be reproduced from this repository alone.
 
