@@ -26,7 +26,7 @@ Munich's official city-service information (address registration, residence perm
 ## Architecture and workflow
 
 ```mermaid
-flowchart LR
+flowchart TD
     Q[English question] --> T[OPUS-MT<br/>adds a German translation]
     T --> L[Seven ranked lists<br/>3 encoders × EN and DE<br/>+ BM25 on the German]
     L --> F[Reciprocal rank fusion<br/>top 30]
