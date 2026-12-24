@@ -14,7 +14,7 @@ https://github.com/user-attachments/assets/dc40132e-a3c6-4914-a023-2e8789c76616
 
 <sub>If the player does not load, download the file: [media/Amtsbruecke_explainer.mp4](media/Amtsbruecke_explainer.mp4).</sub>
 
-> **About this repository:** this is a project overview page. The full source code, experiment scripts and data package are shared team work and include content crawled from stadt.muenchen.de (© City of Munich). They are not published here until the whole team has agreed to a public release and the rights to the crawled page content are clear. Because of this, the project cannot be reproduced from this repository alone.
+> **About this repository:** it holds the team's final notebook, the source code (pipeline, Gradio app, experiment scripts, data-building scripts), the data package built from the City's MIT-licensed question set, and the stage results. Published with the agreement of all three team members. The crawled text of stadt.muenchen.de is **not** included (see "Running the notebooks"), so the notebook needs one rebuilt file before it runs end to end.
 
 ---
 
@@ -134,7 +134,7 @@ Round 2 is much safer, but it rarely answers on its own: it mostly shows pages a
 
 **Small chatbot comparison** (20 test questions, graded blind by one AI model): the Amtsbrücke draft was correct 13 times and wrong 3 times; the best general chatbot answering from memory was correct 7 times and wrong 7 times. This is an indication, not a measurement.
 
-Sources: `results/s6/main_table.csv`, `results/s6/key_tests.csv`, `results/s7/metrics_s7.csv`, `results/s8/s8_full_comparison.csv`, `results/chat_compare/tally.json` in the team's project files (not published here, see below).
+Sources: [`results/s6/main_table.csv`](results/s6/main_table.csv), [`results/s6/key_tests.csv`](results/s6/key_tests.csv), [`results/s7/metrics_s7.csv`](results/s7/metrics_s7.csv), [`results/s8/s8_full_comparison.csv`](results/s8/s8_full_comparison.csv), [`results/chat_compare/tally.json`](results/chat_compare/tally.json).
 
 ## My contribution
 
@@ -148,12 +148,74 @@ This was a 3-member team project. My part was the evaluation side:
 
 The other parts of the system, such as the question sets, the data collection, fine-tuning, the answer model and the app, were built by my teammates.
 
-## Reproducibility and code status
+## Repository contents
 
-- **What is public here:** this overview, the diagram and the explainer video.
-- **What is not public yet:** the team's code (pipeline, Gradio app, experiment scripts, notebook) and data package. Publishing them needs the agreement of all three team members and a licence choice, which have not been given yet.
-- **City page content:** the crawled text of stadt.muenchen.de cannot be redistributed without the City's consent (its terms of use require consent for reuse in other publications). A future code release would include the crawler scripts instead, so authorised users can rebuild the corpus themselves.
-- **Checks already done on the private code (24 Dec 2026):** the app's unit tests pass (22 passed, 12 skipped because they need the search index built from the crawled pages), and the final notebook re-runs end to end on a CPU in a clean environment with identical outputs, when the full data package is present.
+| Path | What it is |
+|---|---|
+| `Amtsbruecke_final.ipynb` | **The final team notebook**, saved with its outputs. It reads the stored stage results and re-runs the classical methods live. |
+| `code/experiments/` | Shared pipeline code (`pipeline.py`, `common.py`) and the stage scripts `s1`–`s8` |
+| `code/kaggle_kernels/` | One script per stage, exactly as run on free Kaggle GPUs, plus `live/amts_live_demo.ipynb` (the recorded live demo) |
+| `code/app/` | The Gradio demo app (`app.py`, `pipeline.py`, `config.json` with the final settings) and its unit tests |
+| `code/data_building/` | Scripts that crawled the official pages and built the data package |
+| `code/website_tools/` | Scripts behind the figures on the project website |
+| `data/` | The data package (questions, relevance labels, MIT-licensed passages) and `nlp_eval.py`: loading, BM25, TF-IDF, dense search, fusion, metrics and paired bootstrap. See `data/NOTICE.md`. |
+| `results/` | The stage outputs that the notebook reads (CSV/JSON) |
+| `media/` | The explainer video |
+
+### The notebooks
+
+There are two notebooks in the project; nothing else was left out.
+
+**`Amtsbruecke_final.ipynb`**: one notebook for the whole project, in this order:
+
+| Section | Content | Stage script |
+|---|---|---|
+| 1. Data | the two test settings and the splits | n/a |
+| 2. Classical core, re-run live | TF-IDF and BM25 with German and English questions (the cross-lingual gap); stage 1: every encoder zero-shot in both settings | `s1_baselines.py` |
+| 3. Fusion and reranking (round 1) | reciprocal rank fusion and the cross-encoder reranker | `s2_fusion_rerank.py` |
+| 4. Fine-tuning the encoder | contrastive fine-tuning of Qwen3-Embedding-0.6B | `s3_synthetic.py`, `s4_finetune.py` |
+| 5. Answers and the two gates (round 1) | answer generation, relevance gate and quote check | `s5_generate.py` |
+| 6. Robustness, statistics and errors | paired bootstrap with Holm correction, robustness tests, error analysis | `s6_robust_stats_errors.py` |
+| 7. Round 2 | seven lists, larger reranker, answer settings chosen again | `s7_retrieval_v2.py`, `s8_generate_v2.py` |
+| 8. Chatbot comparison | ten systems on 20 test questions | `kaggle_kernels/chat_compare/` |
+| 9. Cost per question | cost estimate | n/a |
+| 10. Limits | the team's own list of limitations | n/a |
+
+My parts of the work are sections 2, 3 and 6 and their stage scripts (`s1`, `s2`, `s6`).
+
+**`code/kaggle_kernels/live/amts_live_demo.ipynb`**: the live-demo run of the app on a Kaggle T4 GPU (recorded 13 December 2026; results in `results/live_demo/`). It needs a GPU, the models and the search index.
+
+## Running the notebooks
+
+**1. Install** (Python 3.12, CPU is enough for the final notebook):
+
+```bash
+pip install pandas numpy scikit-learn matplotlib snowballstemmer scipy jupyter
+```
+
+**2. Supply the one missing file.** `data/data/s2026/corpus.jsonl` (the 1,714 crawled pages and forms) is not published, because the City's terms of use require its consent for reuse in other publications. The notebook stops at data loading without it (`FileNotFoundError`). An authorised user can rebuild it from the public website with the team's scripts in `code/data_building/`: `crawl_official_pages.py` (polite crawler, one request at a time), then `match_official_pages.py`, `build_dataset.py` and `build_shared_package.py`. These scripts were written for the team's working folder layout, so paths may need adjusting, and the rebuilt pages will differ from December 2026 because the site changes. **This rebuild path was not tested for this release.**
+
+**3. Run** the notebook from the repository root:
+
+```bash
+jupyter notebook Amtsbruecke_final.ipynb
+```
+
+**What is reproduced:** section 2 recomputes the classical results live; all other sections read the stored stage results in `results/`. The GPU stages (encoders, fine-tuning, reranking, answer generation) are not re-run by the notebook; their scripts are in `code/kaggle_kernels/` and need a GPU, the models below and the corpus.
+
+**Models** (downloaded from Hugging Face by the scripts): Qwen/Qwen3-Embedding-0.6B, BAAI/bge-m3, Qwen/Qwen3-Reranker-4B (round 2; 0.6B in round 1), Qwen/Qwen3-1.7B, Helsinki-NLP/opus-mt-en-de. The fine-tuned encoder is not published; `s4_finetune.py` re-creates it.
+
+**Demo app:** `cd code/app && pip install -r requirements.txt gradio==6.33.0 && python app.py` (GPU), or `APP_BACKEND=tiny python app.py` (CPU stand-in models). The app needs `code/app/index/`, built with `code/app/tools/build_docs.py` and `build_embeddings.py` from the corpus. The full app was not started for this release (no GPU and no corpus here).
+
+### Checks done before publishing (24 December 2026)
+
+- Unit tests on the published files: `cd code/app && python -P -m pytest tests -q` → **22 passed, 12 skipped** (the skipped end-to-end tests need the search index).
+- Final notebook on the published files, clean environment, CPU: **stops at data loading without the corpus**; with the corpus file added it runs end to end (about 8 seconds), **0 errors, all 16 code-cell outputs identical** to the saved notebook.
+- Both notebooks are valid nbformat 4.5 files; no secrets, tokens, private paths or crawled page text in their outputs. The only e-mail addresses in the data are public City office addresses.
+
+### Licence
+
+The team has not chosen a licence yet, so there is no LICENSE file: the code is public to read, but no reuse rights are granted beyond that until the team adds a licence. The data built from LHM-Dienstleistungen-QA keeps its MIT licence (`data/NOTICE.md`).
 
 ## Limitations
 
@@ -165,11 +227,11 @@ The other parts of the system, such as the question sets, the data collection, f
 - A verified quote proves the evidence exists, not that the English answer is perfect.
 - The system only knows what the City's service pages say. It gives no legal advice.
 - The live demo runs only during demonstrations; at other times the website shows recorded example answers.
-- This repository does not contain the code or data, so the results cannot be reproduced from it alone (see "Reproducibility and code status").
+- The crawled City page corpus is not included, so the notebook needs a rebuilt corpus before it runs end to end, and a rebuilt corpus will not match December 2026 exactly (see "Running the notebooks").
 
 ## Possible future work
 
-- Publish the code and the parts of the data that may be shared, with clear setup steps.
+- Test and simplify the corpus rebuild path, and add a licence once the team has chosen one.
 - Re-collect the official pages regularly, so answers stay current.
 - Test with more real questions written by English-speaking users.
 

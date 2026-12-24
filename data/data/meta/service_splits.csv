@@ -1,0 +1,302 @@
+﻿service,split
+"Abgeschleppte Fahrzeuge, zentrale Verwahrstelle",test
+Abmeldung eines Hundes,test
+Allgemeine Heilpraktikererlaubnis,test
+Amtsärztliche Untersuchung – Vorbereitungsdienst (Lehramt),test
+Anmeldung für das Gymnasium,test
+Anmeldung für die Berufsoberschulen,test
+Anmeldung für die Wirtschaftsschulen,test
+Anmietung von Schulräumlichkeiten,test
+Aufenthaltserlaubnis – Betriebliche Aus- und Weiterbildung,test
+Beistandschaft führen,test
+Bestattung von Amts wegen,test
+Betreuer-innen für Ferienangebote,test
+Biotonne anmelden oder ummelden,test
+Bundesweiter Parkausweis (orange) für Behinderte,test
+Defekter Parkscheinautomat,test
+Rauchmelder,test
+Reformierte Gesundheitsuntersuchung zur Einschulung,test
+Reisepass,test
+"Rotes Dauerkennzeichen für Handel, Werkstätten und Hersteller beantragen",test
+Schulberatung – Berufliche Schulen,test
+Schulberatung – Weiterführende Schulen,test
+Sondernutzung von städtischen öffentlichen Grünanlagen,test
+Sorgeerklärung beurkunden,test
+Sprengstoffrechtliche Erlaubnis beantragen und verlängern,test
+Vorübergehende Gaststättenerlaubnis beantragen,test
+Wasserrechtliche Erlaubnis – Erdwärmesonde- Erdwärmekollektor,test
+Winterdienst und Schneeräumung,test
+Wohngeld – Mietzuschuss für Mietwohnungen,test
+Wohnungsbörse,test
+Zulassung von Lebensmittelunternehmen,test
+Änderung im Geburtenregister,test
+Übertragung eines Taxi- oder Mietwagenunternehmens,test
+Abnahme Fliegender Bauten,dev
+Amtsärztliche Begutachtung – Notwendigkeit einer Kurmaßnahme (Beihilfe),dev
+Anmeldung einer Eheschließung,dev
+Anschubfinanzierung ambulante innovative Pflegeangebote,dev
+Antrag auf Stiftungsmitteln - Privatperson in einer Notlage,dev
+Auskunft aus dem Fahreignungsregister,dev
+Auskunft aus dem Gewerberegister,dev
+Auskunft über Alleinsorge aus dem Sorgeregister,dev
+Ausnahme vom Kfz-Verbot auf dem Friedhof für private Besuche,dev
+Beratung für Unternehmen,dev
+Berufswegplanungsstelle (b-wege),dev
+Beschädigung oder Diebstahl von Verkehrszeichen und Straßenschildern,dev
+Bestattung von Föten und totgeborenen Kindern,dev
+Brandschutz,dev
+Referat für Klima- und Umweltschutz----------------------SG Bauzentrum München,dev
+Reisegewerbe-Erlaubnis beantragen,dev
+Rückkehrberatung für Migrantinnen und Migranten,dev
+Siegelung einer Feuerwehrzufahrt,dev
+Störung der Straßenbeleuchtung,dev
+Taxibeschwerden,dev
+Taxigenehmigung,dev
+Umschreibung eines ausländischen Führerscheins,dev
+Versteigerung von Fundsachen,dev
+Verzicht auf Grabnutzungsrechte,dev
+Volljährige (unter 21 Jahre) in Unterhaltsfragen beraten,dev
+Vorläufiger Reisepass,dev
+Übernahme einer ehrenamtlichen Betreuung,dev
+Abfallerzeugernummer,train
+Abgeschlossenheitsbescheinigung beantragen,train
+Ablauf der Mietpreis- und Belegungsbindung von geförderten Wohnungen,train
+Adoption,train
+Adressänderung im eAT nach einem Wohnungswechsel (Umzug - Zuzug),train
+Adressänderung in Fahrzeugpapiere eintragen lassen,train
+Altenhilfe nach § 71 SGB XII,train
+Altersrenten,train
+"Alveni Caritas, Beratungsstelle für Flüchtlinge",train
+Ampel-Störung,train
+Amtlicher Lageplan,train
+Amtsblatt,train
+Amtsärztliche Begutachtung – Kindergeld bei längerer Erkrankung eines erwachsenen Kindes,train
+Amtsärztliche Begutachtung – Nachteilsausgleich bei Studierenden,train
+Amtsärztliche Begutachtung – Prüfungsfähigkeit,train
+Amtsärztliche Untersuchung – Einstellung ins Beamtenverhältnis,train
+Amtsärztliches Gutachten – Außergewöhnliche Belastungen,train
+Anliegerauskünfte über Erschließungsbeiträge,train
+Anmeldung an der Berufsschule,train
+Anmeldung eines Hundes,train
+Anmeldung für Prostituierte,train
+Anmeldung für Prostitutionsgewerbe (Bordell),train
+Anmeldung für die Fachoberschulen,train
+Anmeldung für die Grundschule,train
+Anmeldung für die Mittelschule,train
+Anmeldung für die Realschule,train
+Anmeldung von ambulanten Pflegediensten,train
+Anmeldung von nichtärztlichen Heilberufen,train
+Anmeldung – Gesamtschule (WBG),train
+Anmeldung – Orientierungsstufe (Ori),train
+Anmietung von Schulsportanlagen,train
+Anonyme Bestattung,train
+Anregung einer rechtlichen Betreuung,train
+Anzeige für einen Gartenbrunnen,train
+Anzeige von Einzelraumfeuerungsanlagen,train
+Anzeige von abfallrechtlichen Missständen,train
+Anzeige zum Umgang und Lagerung wassergefährdender Stoffe,train
+Arbeitsgemeinschaft allergiekrankes Kind (AAK) e,train
+Arbeitslosengeld II,train
+Arbeitsvermittlung,train
+Artenschutz – Geschützte Tiere halten oder verkaufen,train
+Asyl beantragen,train
+Aufenthalt als Au-pair,train
+Aufenthalt zur medizinischen Behandlung – Botschaftspatienten,train
+Aufenthalt zur medizinischen Behandlung – Privatpatienten und Selbstzahler,train
+Aufenthalts- und Arbeitserlaubnis – Nicht-EU-Bürger,train
+Aufenthaltserlaubnis  – Working-Holiday- oder Youth-Mobility-Programm,train
+Aufenthaltserlaubnis nach § 25 Abs,train
+Aufenthaltserlaubnis –  Fachkräfte mit akademischer Ausbildung,train
+Aufenthaltserlaubnis – Arbeitsplatzsuche nach dem Studium,train
+Aufenthaltserlaubnis – Deutsch-Intensivsprachkurs,train
+Aufenthaltsgestattung für das Asylverfahren,train
+Aufenthaltstitel – Geschäftsführer-innen,train
+Aufhebung des Sperrkontos,train
+Aufnehmen in das Wählerverzeichnis,train
+Aus dem Ausland eingeführtes Fahrzeug anmelden,train
+Aus dem Verkehrsraum entfernte Fahrräder (Schrotträder),train
+Ausflugsfahrten mit Personenkraftwagen,train
+Ausfuhrkennzeichen beantragen,train
+Auskunft aus dem Fahrzeugregister beantragen,train
+"Auskunft aus dem Gewerbezentralregister – Juristische Personen, Personenvereinigungen",train
+Auskunft für die Abholung von Führerscheinen,train
+Auskunft zum Höchstgrundwasserstand,train
+Auskunft über Bodenrichtwerte,train
+Auskunftssperre einrichten,train
+Auslandspraktikum während oder nach der Ausbildung,train
+Ausländische Studierende – Wechsel der Fachrichtung oder Hochschule,train
+Ausnahmegenehmigungen zum Befahren der Umweltzone,train
+Ausschreibungen und Vergaben,train
+Ausweisdokumente für die ganze Familie,train
+Auszeichnung „München dankt!“,train
+BAföG – Abendgymnasium,train
+BAföG – Antrag Ausbildungsförderung,train
+BAföG – Aufstiegsfortbildung in Teilzeit (AFBG),train
+Babyerstausstattung,train
+Beglaubigung von Dokumenten bis zu 5 Dokumenten,train
+Beglaubigung von Unterschriften,train
+Beglaubigung von mehr als 20 Dokumenten,train
+Begleitung von internationalen Schulprogrammen,train
+Beibehaltungsgenehmigung der deutschen Staatsangehörigkeit beantragen,train
+Beisetzung in Familiengrabstätten,train
+Bekleidung beantragen,train
+Belegungsrechte für Wohnungen,train
+Belegungsverstöße bei geförderten Wohnungen,train
+Beratung durch die Münchner Betreuungsvereine,train
+Beratung durch die Patientenbeauftragte,train
+Beratung für Unternehmen zum Klimaschutz,train
+Beratung für die Kreativwirtschaft,train
+Beratung für gehörlose Menschen,train
+Beratung von werdenden Eltern,train
+Beratung zu Gründung und Selbstständigkeit,train
+Beratung zu sexuell übertragbaren Infektionen,train
+Beratung zum Baurecht,train
+Beratung zur Einreise ausländischer Fachkräfte,train
+Beratung zur Fahreignung,train
+Beratung zur Tuberkulose,train
+"Beratungsstellen für Eltern, Kinder und Jugendliche",train
+Berufliche (Neu-) Orientierung,train
+Berufsbetreuer-innen,train
+Beschleunigtes Fachkräfteverfahren,train
+Beschwerde über Baulärm,train
+"Beschwerde über Gewerbebetriebe (Lärm, Luft, Licht)",train
+Beschwerde über Lebensmittel oder Hygienemängel,train
+Beschwerde über eine Gaststätte,train
+Bestattung in den Heckengärten,train
+Bestattung unter Bäumen,train
+Betriebliche Eigenkontrolle,train
+Betriebserlaubnis für Kindertageseinrichtungen,train
+Betriebskostenförderung für Eltern-Kind-Initiativen (EKI),train
+Betteln,train
+Bewachungsgewerbe – Erlaubnis beantragen,train
+Bewerbung für den Starter Filmpreis,train
+Bewilligung für gewerbliche Tätigkeiten auf den städtischen Friedhöfen,train
+Bezirkssozialarbeit (BSA),train
+BildungsLokale – Bildungsberatung in den Stadtteilen,train
+Blaue Karte EU – Ausländische Staatsangehörige,train
+Bodenmarkierungen vor Einfahrten,train
+Bohranzeige Brunnen –  Wärmepumpe- Kühlanlage ab 50kW,train
+Bohrungen und Arbeiten im Grundwasser,train
+Briefwahl beantragen,train
+Christbaumverkauf,train
+Christkindlmarkt – Genehmigung für Verkaufsstand,train
+CultureClouds,train
+Daueraufenthaltsbescheinigung für EU- und EWR-Staatsangehörige,train
+Defekte Poller,train
+Defekte Spielgeräte oder Verunreinigungen auf öffentlichen Spielplätzen,train
+Defekte öffentliche Fahrradständer,train
+Defekte öffentliche Sitzbänke,train
+Denkmalschutz,train
+Deutsche Staatsangehörigkeit durch Erklärung,train
+Qualifizierung zur Kindertagespflegeperson,train
+Radl-Sicherheitscheck,train
+Radlstadtplan,train
+Radltouren für Neubürger-innen,train
+Rein,train
+Rentenauskunft,train
+Restmülltonne anmelden oder ummelden,train
+Rettungsdienstrechtliche Genehmigung beantragen,train
+Rotes Dauerkennzeichen für Oldtimer beantragen,train
+Saisonkennzeichen beantragen,train
+Sanierungsmaßnahmen an Grabmalen auf dem Alten Südfriedhof und dem Alten Nordfriedhof,train
+Sargbestattung,train
+Schadenersatzanspruch gegen die Stadt München,train
+Schloss Kempfenhausen,train
+Schulberatung – Gymnasium,train
+Schulberatung – Inklusion,train
+Schulberatung – Mehrsprachig,train
+"Schulberatung – Realschule, Orientierungsstufe, Gesamtschule",train
+Schuldner- und Insolvenzberatung der Stadt München,train
+Schule der Phantasie – Anmeldung,train
+Schulsprengel – Gastschulantrag,train
+Schulärztliche Sprechstunde,train
+Schwangerschaftskonfliktberatung,train
+Schwarzarbeit,train
+Schwerbehindertenausweis,train
+Schöffenamt,train
+Schülersammelliste für eine schulische Reise,train
+Seniorenvertretung,train
+Sitzgelegenheiten vor Ladengeschäften und Hausfassaden,train
+Sondernutzungserlaubnis für Werbefahrten,train
+Sonderzahlung für Schüler-innen,train
+Sonntags- und Feiertagsfahrverbot – Ausnahmegenehmigung,train
+Sorgerecht beantragen,train
+"Sorgerecht, Unterhalt, Umgangsrecht",train
+Soziale Beratung bei bestehender Wohnungslosigkeit,train
+Sozialreferat----------------------Bürgerschaftliches Engagement und Konfliktmanagement,train
+Spartenauskunft Kanalbestand,train
+Spenden einer Parkbank in einer städtischen Grünanlage,train
+Sperrbezirke im Stadtgebiet,train
+Sperrmüllabholdienst,train
+Sperrzeiten,train
+Sportförderung für Kinder,train
+Sprachliche Unterstützung für Schulen,train
+Stadtwerke München GmbH,train
+Standesamtsurkunden aus dem Stadtarchiv,train
+Sterbeurkunde,train
+Sterbeurkunde bei Todesfall im Ausland,train
+Stiller Feiertag,train
+Stipendium Interkulturelles - Internationales,train
+Straßenumfragen für Marktforschung oder Verbraucherbefragungen,train
+Streetwork für Jugendliche und junge Erwachsene,train
+"Strom, Gas und Wasser von den Stadtwerken",train
+Stromkostenzuschuss,train
+Studium nach Au-pair-Aufenthalt oder freiwilligem sozialen Jahr,train
+Städtische Schullandheime und Bildungsstätten,train
+Tagesbetreuungsbörse für Kinder,train
+Tanz- und Theaterproduktionen mit Laien,train
+Technische Änderungen in Fahrzeugpapiere eintragen lassen,train
+Tierkörperbeseitigung,train
+Transport übergroßer Ladungen – Ausnahmegenehmigung,train
+Trägerauswahlverfahren für Kita-Bauten,train
+Umschreibung Dienstführerschein,train
+Verstorbene suchen,train
+Verstöße gegen die Schulpflicht,train
+Verstöße gegen die Schulpflicht - Beratung für Schulen,train
+Verunreinigte oder beschädigte Brunnen,train
+Verwarnungs- und Bußgeldverfahren Straßenverkehr,train
+Verzicht auf die deutsche Staatsangehörigkeit erklären,train
+Veterinäramt,train
+Vollzug der Zweckentfremdungssatzung,train
+Vor-Ort-Checks vom Bauzentrum München,train
+Vorfälle mit gefährlichen Hunden,train
+Vormundschaft und Pflegschaft bei Minderjährigen,train
+Vorübergehendes Haltverbot für Filmaufnahmen und Veranstaltungen,train
+Vorübergehendes Haltverbot für Umzüge und  Baustellen,train
+Wachperson anmelden,train
+Waffenbesitzkarte beantragen,train
+Wartezeitauskunft der gesetzlichen Rentenversicherung,train
+Wasserrechtliche Erlaubnis –  Wärmepumpe- Kühlanlage bis 50kW,train
+Wasserrechtliche Erlaubnis – Bauen in Überschwemmungsgebieten,train
+Wasserrechtliche Erlaubnis – Bauvorhaben im Grundwasser,train
+Wasserrechtliche Erlaubnis – Wärmepumpe- Kühlanlage ab 50kW,train
+Wechselkennzeichen,train
+Werbeverkaufsstand in der Altstadt-Fußgängerzone,train
+Widerruf Verlust oder Diebstahl der eID-Karte,train
+Widerruf der Verlust- oder Diebstahlanzeige von Personalausweis oder Reisepass,train
+Wildtiere und Jagd in der Stadt,train
+Wintersport,train
+Wohngeld Negativbescheinigung,train
+Wohngeld – Lastenzuschuss für Eigentumswohnungen,train
+Wohnsitz abmelden,train
+Wohnsitz anmelden oder ummelden,train
+Wohnsitz anmelden- ummelden mit Änderung der Fahrzeugpapiere,train
+Wohnungsgeberbestätigung,train
+Wunschkennzeichen,train
+Zahlungen und Mahnungen,train
+Zahnärztliche Hausbesuche für Alte und Pflegebedürftige,train
+Zufahrtserlaubnis für Oktoberfest und Oide Wiesn,train
+Zufahrtserlaubnis in die Fußgängerzone,train
+Zulassung für ein Taxi oder Mietwagen,train
+Zulässige Miethöhe bei geförderten Wohnungen,train
+Zuschuss zu Essen auf Rädern-Sozialer Mittagstisch,train
+Zuschuss zu den Elternbeiträgen für private Kitas,train
+Zuschuss zum Kauf eines Computers für Senior-innen,train
+"Zweitpass, weitere Reisepässe",train
+Zweitwohnungsteuer,train
+Änderung im Ehe- oder Lebenspartnerschaftsregister,train
+Änderung im Sterberegister,train
+Ärztliche Bescheinigung zum Mitführen von Betäubungsmitteln,train
+Übermittlungssperre von Daten,train
+Übernahme von Bestattungskosten,train
+Übertrag des Aufenthaltstitels in den neuen Pass,train

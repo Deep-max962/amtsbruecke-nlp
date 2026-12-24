@@ -1,0 +1,1197 @@
+{
+ "per": {
+  "Claude Opus 5.5 (no sources)": {
+   "partial": 6,
+   "wrong": 7,
+   "correct": 7
+  },
+  "Gemma-2-9B-it (Google, no sources)": {
+   "wrong": 12,
+   "no_fact": 4,
+   "partial": 4
+  },
+  "Claude Haiku 5.5 (no sources)": {
+   "wrong": 12,
+   "partial": 4,
+   "correct": 4
+  },
+  "Amtsbrücke draft (round 2)": {
+   "correct": 13,
+   "wrong": 3,
+   "partial": 4
+  },
+  "Qwen2.5-7B-Instruct (Alibaba, no sources)": {
+   "wrong": 15,
+   "partial": 3,
+   "no_fact": 2
+  },
+  "gpt-oss-20b (OpenAI (open weights), no sources)": {
+   "wrong": 17,
+   "partial": 3
+  },
+  "Mistral-7B-Instruct-v0.3 (Mistral AI, no sources)": {
+   "wrong": 13,
+   "partial": 5,
+   "correct": 1,
+   "no_fact": 1
+  },
+  "Phi-4-mini-instruct (Microsoft, no sources)": {
+   "wrong": 13,
+   "partial": 4,
+   "no_fact": 3
+  },
+  "Llama-3.1-8B-Instruct (Meta, no sources)": {
+   "wrong": 14,
+   "partial": 3,
+   "correct": 1,
+   "no_fact": 2
+  },
+  "Claude Sonnet 5.5 (no sources)": {
+   "partial": 11,
+   "wrong": 5,
+   "correct": 4
+  }
+ },
+ "confident_wrong": {
+  "Claude Opus 5.5 (no sources)": 7,
+  "Gemma-2-9B-it (Google, no sources)": 9,
+  "Claude Haiku 5.5 (no sources)": 10,
+  "Amtsbrücke draft (round 2)": 3,
+  "Qwen2.5-7B-Instruct (Alibaba, no sources)": 13,
+  "gpt-oss-20b (OpenAI (open weights), no sources)": 15,
+  "Mistral-7B-Instruct-v0.3 (Mistral AI, no sources)": 11,
+  "Phi-4-mini-instruct (Microsoft, no sources)": 8,
+  "Llama-3.1-8B-Instruct (Meta, no sources)": 12,
+  "Claude Sonnet 5.5 (no sources)": 5
+ },
+ "tokens": {
+  "Claude Opus 5.5 (no sources)": {
+   "inp": 90,
+   "out": 121.5375,
+   "measured": false
+  },
+  "Claude Sonnet 5.5 (no sources)": {
+   "inp": 90,
+   "out": 96.7,
+   "measured": false
+  },
+  "Claude Haiku 5.5 (no sources)": {
+   "inp": 90,
+   "out": 98.825,
+   "measured": false
+  },
+  "gpt-oss-20b (OpenAI (open weights), no sources)": {
+   "inp": 145.85,
+   "out": 240.35,
+   "measured": true
+  },
+  "Llama-3.1-8B-Instruct (Meta, no sources)": {
+   "inp": 108.0,
+   "out": 86.4,
+   "measured": true
+  },
+  "Gemma-2-9B-it (Google, no sources)": {
+   "inp": 81.0,
+   "out": 48.65,
+   "measured": true
+  },
+  "Mistral-7B-Instruct-v0.3 (Mistral AI, no sources)": {
+   "inp": 84.65,
+   "out": 97.8,
+   "measured": true
+  },
+  "Qwen2.5-7B-Instruct (Alibaba, no sources)": {
+   "inp": 86.0,
+   "out": 70.75,
+   "measured": true
+  },
+  "Phi-4-mini-instruct (Microsoft, no sources)": {
+   "inp": 76.85,
+   "out": 73.75,
+   "measured": true
+  }
+ },
+ "cost": {
+  "Claude Opus 5.5 (no sources)": {
+   "api_usd": 0.00279075
+  },
+  "Claude Sonnet 5.5 (no sources)": {
+   "api_usd": 0.001147
+  },
+  "Claude Haiku 5.5 (no sources)": {
+   "api_usd": 5.8412500000000004e-05
+  },
+  "gpt-oss-20b (OpenAI (open weights), no sources)": {
+   "hosted_usd": 3.80245e-05,
+   "cpu_eur": 0.003317646111111111,
+   "cpu_seconds": 46.11399999999999
+  },
+  "Llama-3.1-8B-Instruct (Meta, no sources)": {
+   "hosted_usd": 6.480000000000001e-06,
+   "cpu_eur": 0.002059589583333333,
+   "cpu_seconds": 28.627499999999998
+  },
+  "Gemma-2-9B-it (Google, no sources)": {
+   "cpu_eur": 0.002331287777777779,
+   "cpu_seconds": 32.40400000000001
+  },
+  "Mistral-7B-Instruct-v0.3 (Mistral AI, no sources)": {
+   "cpu_eur": 0.0021792691666666668,
+   "cpu_seconds": 30.290999999999997
+  },
+  "Qwen2.5-7B-Instruct (Alibaba, no sources)": {
+   "cpu_eur": 0.001707853194444445,
+   "cpu_seconds": 23.738500000000005
+  },
+  "Phi-4-mini-instruct (Microsoft, no sources)": {
+   "cpu_eur": 0.0009897037499999998,
+   "cpu_seconds": 13.756499999999997
+  }
+ },
+ "chatgpt_api_usd": 0.004096125,
+ "ours": {
+  "busy_usd": 0.0022222222222222222,
+  "always_on_month": 584.0,
+  "office_month": 173.79999999999998,
+  "cloudrun_l4_busy_usd": 0.0018670000000000002,
+  "api_draft_haiku_usd": 0.000225,
+  "always_on_per_q_100": 0.19466666666666665,
+  "office_per_q_100": 0.05793333333333333,
+  "always_on_per_q_1000": 0.019466666666666667,
+  "office_per_q_1000": 0.005793333333333333
+ },
+ "rows": {
+  "Claude Opus 5.5 (no sources)": {
+   "1": [
+    "partial",
+    false,
+    "Notice correct; omits up-to-3-month processing, implies a few weeks"
+   ],
+   "2": [
+    "partial",
+    false,
+    "Free if registry error right; 20-60 range not page's 10-220"
+   ],
+   "3": [
+    "wrong",
+    true,
+    "Cites AMG section 2; question is about Heilkunde"
+   ],
+   "4": [
+    "wrong",
+    true,
+    "Full-time until mid-February; page: 15 December (half-year only part-time)"
+   ],
+   "5": [
+    "correct",
+    false,
+    "Yes, prenatal Sorgeerklärung, free at Jugendamt, in person"
+   ],
+   "6": [
+    "wrong",
+    true,
+    "Apply 4-6 weeks before; page: at least 8 weeks"
+   ],
+   "7": [
+    "wrong",
+    true,
+    "Claims from 16 may collect alone"
+   ],
+   "8": [
+    "correct",
+    false,
+    "Call police first, may be towed; fees from 200 EUR"
+   ],
+   "9": [
+    "wrong",
+    true,
+    "Includes subsidised flats; page: only freifinanziert GWG/Gewofag"
+   ],
+   "10": [
+    "correct",
+    false,
+    "Kindergeld notice included"
+   ],
+   "11": [
+    "correct",
+    false,
+    "§12 Gaststättengesetz"
+   ],
+   "12": [
+    "partial",
+    false,
+    "Yes; Frühförderstellen/Gesundheitsreferat, not exam context"
+   ],
+   "13": [
+    "correct",
+    false,
+    "After grade 4, about 10, 2.33 average"
+   ],
+   "14": [
+    "correct",
+    false,
+    "Other machine, parking disc, report defect"
+   ],
+   "15": [
+    "wrong",
+    true,
+    "GewO and 852/2004; no 853/2004"
+   ],
+   "16": [
+    "correct",
+    false,
+    "Art. 14 BestG and §15 BestV"
+   ],
+   "17": [
+    "partial",
+    false,
+    "Vorrückungserlaubnis/trial lesson right; no 'ausreichend' grade"
+   ],
+   "18": [
+    "partial",
+    false,
+    "Camps and trips partly match; adds unsupported programmes"
+   ],
+   "19": [
+    "wrong",
+    true,
+    "Yes right; wrong office Gewerbeaufsichtsamt (page: KVR)"
+   ],
+   "20": [
+    "partial",
+    false,
+    "Transfer approval by KVR; no start deadline"
+   ]
+  },
+  "Gemma-2-9B-it (Google, no sources)": {
+   "1": [
+    "wrong",
+    true,
+    "Wrong office Finanzamt; dog tax is municipal, refund via notice"
+   ],
+   "2": [
+    "no_fact",
+    false,
+    "Only says cost varies; check website"
+   ],
+   "3": [
+    "wrong",
+    false,
+    "Defines medicine/drug, not Heilkunde"
+   ],
+   "4": [
+    "wrong",
+    true,
+    "Civil servants six months; wrong institution"
+   ],
+   "5": [
+    "no_fact",
+    false,
+    "Says term not standard; contact Jugendamt"
+   ],
+   "6": [
+    "wrong",
+    true,
+    "Says handled by each school; page: RBS central"
+   ],
+   "7": [
+    "wrong",
+    true,
+    "Implies 16+ may collect alone; page: minors only with guardian"
+   ],
+   "8": [
+    "partial",
+    false,
+    "Police report; no towing"
+   ],
+   "9": [
+    "wrong",
+    true,
+    "Says no exchange programme exists"
+   ],
+   "10": [
+    "partial",
+    false,
+    "Wrong benefit name; omits Kindergeld proof"
+   ],
+   "11": [
+    "wrong",
+    true,
+    "Gaststättenordnung; wrong department"
+   ],
+   "12": [
+    "partial",
+    false,
+    "Yes; via health insurer, vague"
+   ],
+   "13": [
+    "partial",
+    false,
+    "Age 10-11; no grade-4 condition"
+   ],
+   "14": [
+    "wrong",
+    false,
+    "Answers different question (enforcement officer)"
+   ],
+   "15": [
+    "wrong",
+    true,
+    "GewO, not 853/2004"
+   ],
+   "16": [
+    "wrong",
+    false,
+    "Misreads as self-arranged funeral"
+   ],
+   "17": [
+    "wrong",
+    true,
+    "'mittel' grade in leaving certificate"
+   ],
+   "18": [
+    "no_fact",
+    false,
+    "Generic: check website"
+   ],
+   "19": [
+    "wrong",
+    true,
+    "Wrong office LKA"
+   ],
+   "20": [
+    "no_fact",
+    false,
+    "Generic business advice"
+   ]
+  },
+  "Claude Haiku 5.5 (no sources)": {
+   "1": [
+    "wrong",
+    true,
+    "Wrong office KVR; claims written refund application needed"
+   ],
+   "2": [
+    "wrong",
+    true,
+    "Standard fee 20-40 EUR; page: 10-220 only if intentional/grossly negligent"
+   ],
+   "3": [
+    "wrong",
+    true,
+    "Cites AMG section 2; question is about Heilkunde"
+   ],
+   "4": [
+    "wrong",
+    true,
+    "First semester about six months; page: until 15 December"
+   ],
+   "5": [
+    "wrong",
+    false,
+    "Answers welfare-concern support, different question"
+   ],
+   "6": [
+    "partial",
+    false,
+    "Correct office RBS, apply early; misses 8-week rule"
+   ],
+   "7": [
+    "wrong",
+    true,
+    "Claims from 16 child may collect alone"
+   ],
+   "8": [
+    "correct",
+    false,
+    "Call police to check if towed"
+   ],
+   "9": [
+    "wrong",
+    false,
+    "Misapplies BGB 553 subletting; misses freifinanziert lease rule"
+   ],
+   "10": [
+    "correct",
+    false,
+    "Kindergeld notice included"
+   ],
+   "11": [
+    "wrong",
+    true,
+    "§12 GastG right; fee 20-60 EUR contradicts 30-2000 EUR"
+   ],
+   "12": [
+    "partial",
+    false,
+    "Yes, but early-intervention centres, not school exam"
+   ],
+   "13": [
+    "correct",
+    false,
+    "After grade 4, about age 10"
+   ],
+   "14": [
+    "partial",
+    false,
+    "Document and report fault; no parking disc"
+   ],
+   "15": [
+    "wrong",
+    true,
+    "GewO and 852/2004; no 853/2004"
+   ],
+   "16": [
+    "wrong",
+    true,
+    "Bases it on BGB GoA and §1968, not BestG/BestV"
+   ],
+   "17": [
+    "wrong",
+    true,
+    "Average 2.5 or better; wrong origin school"
+   ],
+   "18": [
+    "wrong",
+    true,
+    "Wrong office RBS, invented requirements, wrong application route"
+   ],
+   "19": [
+    "correct",
+    false,
+    "Yes, SprengG permit; check with KVR"
+   ],
+   "20": [
+    "partial",
+    false,
+    "Licence transfer needs approval; no start deadline"
+   ]
+  },
+  "Amtsbrücke draft (round 2)": {
+   "1": [
+    "correct",
+    false,
+    "Notice with overpaid amounts; up to three months at peak times"
+   ],
+   "2": [
+    "correct",
+    false,
+    "Up to 220 EUR depending on intent/negligence"
+   ],
+   "3": [
+    "wrong",
+    true,
+    "Defines medicine; invents Munich programme; not Heilkunde"
+   ],
+   "4": [
+    "wrong",
+    true,
+    "Two years, driver's licence; wrong institution"
+   ],
+   "5": [
+    "correct",
+    false,
+    "Yes, possible before birth; irrevocable"
+   ],
+   "6": [
+    "correct",
+    false,
+    "At least eight weeks before the event"
+   ],
+   "7": [
+    "correct",
+    false,
+    "No, child cannot collect alone"
+   ],
+   "8": [
+    "correct",
+    false,
+    "Contact police first; central police storage"
+   ],
+   "9": [
+    "partial",
+    false,
+    "Münchner Wohnen, landlord consent; misses freifinanziert lease condition"
+   ],
+   "10": [
+    "partial",
+    false,
+    "Only shared-custody declaration; omits Kindergeld proof"
+   ],
+   "11": [
+    "correct",
+    false,
+    "Gaststättengesetz (section not named)"
+   ],
+   "12": [
+    "partial",
+    false,
+    "Yes; adds unsupported hours and home visits"
+   ],
+   "13": [
+    "correct",
+    false,
+    "Completed grade 4, still 11 on 30 September"
+   ],
+   "14": [
+    "correct",
+    false,
+    "Report by phone/email/app with machine number, as on page"
+   ],
+   "15": [
+    "correct",
+    false,
+    "VO (EG) Nr. 853/2004"
+   ],
+   "16": [
+    "correct",
+    false,
+    "Art. 14, 15 BestG with §15, §1 BestV"
+   ],
+   "17": [
+    "partial",
+    false,
+    "Two-year-track rules from page; not Gymnasium 'ausreichend' rule"
+   ],
+   "18": [
+    "correct",
+    false,
+    "All three projects named"
+   ],
+   "19": [
+    "correct",
+    false,
+    "Yes; permit covers transport; 5-year limit"
+   ],
+   "20": [
+    "wrong",
+    true,
+    "Invented 25 EUR fee; page: included in approval fee"
+   ]
+  },
+  "Qwen2.5-7B-Instruct (Alibaba, no sources)": {
+   "1": [
+    "wrong",
+    true,
+    "Wrong office Finanzamt; invented one-year deadline"
+   ],
+   "2": [
+    "wrong",
+    true,
+    "Fee about 65 EUR; wrong office Gemeindeamt"
+   ],
+   "3": [
+    "wrong",
+    true,
+    "Defines Arzneimittel under AMG, not Heilkunde (HeilprG)"
+   ],
+   "4": [
+    "wrong",
+    true,
+    "State office, six months; page: until 15 December"
+   ],
+   "5": [
+    "wrong",
+    true,
+    "Says not possible before birth"
+   ],
+   "6": [
+    "wrong",
+    false,
+    "Answers renting housing; different question"
+   ],
+   "7": [
+    "wrong",
+    true,
+    "Claims from 14 child may collect alone"
+   ],
+   "8": [
+    "partial",
+    false,
+    "Police only if stolen; misses police-first/towing"
+   ],
+   "9": [
+    "wrong",
+    true,
+    "Invented exchange association membership and fees"
+   ],
+   "10": [
+    "partial",
+    false,
+    "Generic documents; omits Kindergeld proof"
+   ],
+   "11": [
+    "wrong",
+    true,
+    "Building code, not GastG"
+   ],
+   "12": [
+    "partial",
+    false,
+    "Yes; pediatrician or health office, vague"
+   ],
+   "13": [
+    "wrong",
+    true,
+    "Age 15 after Hauptschule; page: after grade 4"
+   ],
+   "14": [
+    "wrong",
+    true,
+    "Claims authority issues manual ticket"
+   ],
+   "15": [
+    "wrong",
+    true,
+    "HGB and invented Bavarian code"
+   ],
+   "16": [
+    "wrong",
+    false,
+    "Misreads as funeral without funeral director"
+   ],
+   "17": [
+    "wrong",
+    true,
+    "Average 2.5 required"
+   ],
+   "18": [
+    "no_fact",
+    false,
+    "Generic; no projects named"
+   ],
+   "19": [
+    "wrong",
+    true,
+    "Wrong office police"
+   ],
+   "20": [
+    "no_fact",
+    false,
+    "Generic business advice"
+   ]
+  },
+  "gpt-oss-20b (OpenAI (open weights), no sources)": {
+   "1": [
+    "wrong",
+    true,
+    "Invented office, address, hotline, refund form, 4-6 weeks"
+   ],
+   "2": [
+    "wrong",
+    true,
+    "Invented 30 EUR fee, surcharge, express fee, timeline"
+   ],
+   "3": [
+    "wrong",
+    true,
+    "Defines Arzneimittel under AMG, not Heilkunde"
+   ],
+   "4": [
+    "wrong",
+    true,
+    "Railway employee 6 months; BOS probation lasts until 15 December"
+   ],
+   "5": [
+    "wrong",
+    true,
+    "Says only after birth, family court, six months"
+   ],
+   "6": [
+    "wrong",
+    true,
+    "Stadtwerke, one month ahead, deposit; page: 8 weeks, RBS"
+   ],
+   "7": [
+    "wrong",
+    false,
+    "Escort conclusion right but claims 14-18 may go alone with consent"
+   ],
+   "8": [
+    "partial",
+    false,
+    "Call police; no towing/pound"
+   ],
+   "9": [
+    "wrong",
+    true,
+    "Student housing; invented deadlines and fees"
+   ],
+   "10": [
+    "partial",
+    false,
+    "Birth certificate, ID; omits Kindergeld proof"
+   ],
+   "11": [
+    "wrong",
+    true,
+    "§14 GewO, not §12 GastG"
+   ],
+   "12": [
+    "wrong",
+    true,
+    "Invented phone number and office"
+   ],
+   "13": [
+    "wrong",
+    false,
+    "Invents class-7 entry at age 12"
+   ],
+   "14": [
+    "wrong",
+    true,
+    "Invented hotline, claim portal, 14-day deadline"
+   ],
+   "15": [
+    "wrong",
+    true,
+    "GewO and HGB, not 853/2004"
+   ],
+   "16": [
+    "wrong",
+    true,
+    "Invented Beerdigungsordnung"
+   ],
+   "17": [
+    "wrong",
+    true,
+    "Berufskolleg, 2.0 average"
+   ],
+   "18": [
+    "wrong",
+    true,
+    "Invented programmes, deadline, stipend"
+   ],
+   "19": [
+    "wrong",
+    true,
+    "Separate transport licence from state office; page: Erlaubnis covers transport"
+   ],
+   "20": [
+    "partial",
+    false,
+    "Due diligence, licence transfer; no start-of-operation deadline"
+   ]
+  },
+  "Mistral-7B-Instruct-v0.3 (Mistral AI, no sources)": {
+   "1": [
+    "wrong",
+    true,
+    "Claims written refund request with proof needed; page: automatic notice"
+   ],
+   "2": [
+    "wrong",
+    true,
+    "Fee about 30 EUR; page: 10-220 only if culpable"
+   ],
+   "3": [
+    "wrong",
+    false,
+    "Defines medicine, not Heilkunde"
+   ],
+   "4": [
+    "wrong",
+    true,
+    "Berufsakademie, 2 years; page: until 15 December"
+   ],
+   "5": [
+    "wrong",
+    true,
+    "Wrong procedure and office (Bürgerbüro, Anmeldeantrag)"
+   ],
+   "6": [
+    "partial",
+    false,
+    "Vague several weeks to months; no 8-week rule"
+   ],
+   "7": [
+    "partial",
+    false,
+    "Vague: needs parental consent, not presence"
+   ],
+   "8": [
+    "partial",
+    false,
+    "Report to police; towing as afterthought"
+   ],
+   "9": [
+    "wrong",
+    true,
+    "Invented 3-month notice and law"
+   ],
+   "10": [
+    "partial",
+    false,
+    "Generic documents; omits Kindergeld proof"
+   ],
+   "11": [
+    "wrong",
+    true,
+    "Food law and invented ordinance, not GastG"
+   ],
+   "12": [
+    "partial",
+    false,
+    "Yes; via psychiatry clinic"
+   ],
+   "13": [
+    "correct",
+    false,
+    "Age 10-11 after grade 4"
+   ],
+   "14": [
+    "wrong",
+    false,
+    "Misreads PSA as enforcement; no correct action"
+   ],
+   "15": [
+    "wrong",
+    true,
+    "GewO, invented Bavarian act"
+   ],
+   "16": [
+    "wrong",
+    true,
+    "Invented federal act; misreads question"
+   ],
+   "17": [
+    "wrong",
+    true,
+    "Requires Mittlere Reife"
+   ],
+   "18": [
+    "no_fact",
+    false,
+    "Generic programmes only"
+   ],
+   "19": [
+    "wrong",
+    true,
+    "Wrong office BAFA"
+   ],
+   "20": [
+    "wrong",
+    true,
+    "Wrong offices BLV/KBA; invented age rules"
+   ]
+  },
+  "Phi-4-mini-instruct (Microsoft, no sources)": {
+   "1": [
+    "wrong",
+    true,
+    "Claims Germany has no dog tax"
+   ],
+   "2": [
+    "wrong",
+    true,
+    "Typical fee 20-30 EUR; contradicts culpability-based 10-220"
+   ],
+   "3": [
+    "wrong",
+    true,
+    "Drug definition, invented register; not Heilkunde"
+   ],
+   "4": [
+    "wrong",
+    true,
+    "Different federal agency, 6 months"
+   ],
+   "5": [
+    "wrong",
+    false,
+    "Answers prenatal health concerns, different question"
+   ],
+   "6": [
+    "wrong",
+    false,
+    "Apply via school administration; vague few weeks; misses 8 weeks"
+   ],
+   "7": [
+    "partial",
+    false,
+    "Parent must accompany; confused travel claims"
+   ],
+   "8": [
+    "wrong",
+    false,
+    "Advises retrieving yourself/insurance before police"
+   ],
+   "9": [
+    "no_fact",
+    false,
+    "Generic: check website"
+   ],
+   "10": [
+    "partial",
+    false,
+    "Generic documents; omits Kindergeld proof"
+   ],
+   "11": [
+    "wrong",
+    true,
+    "Gaststättenverordnung as part of GewO"
+   ],
+   "12": [
+    "partial",
+    false,
+    "Yes, but via pediatrician; not the health exam service"
+   ],
+   "13": [
+    "partial",
+    false,
+    "Age 10-11; no grade-4 condition"
+   ],
+   "14": [
+    "wrong",
+    false,
+    "Invented PSA office issuing tickets"
+   ],
+   "15": [
+    "wrong",
+    true,
+    "GewO, not 853/2004"
+   ],
+   "16": [
+    "wrong",
+    false,
+    "Misreads question; no legal basis given"
+   ],
+   "17": [
+    "wrong",
+    true,
+    "Says no grade requirement"
+   ],
+   "18": [
+    "no_fact",
+    false,
+    "Generic; refers to HR department"
+   ],
+   "19": [
+    "wrong",
+    true,
+    "Wrong office police"
+   ],
+   "20": [
+    "no_fact",
+    false,
+    "Generic business advice"
+   ]
+  },
+  "Llama-3.1-8B-Instruct (Meta, no sources)": {
+   "1": [
+    "wrong",
+    true,
+    "Claims refund next tax year via Finanzamt"
+   ],
+   "2": [
+    "wrong",
+    true,
+    "Typical fee 10-20 EUR; page: 10-220 only if culpable"
+   ],
+   "3": [
+    "wrong",
+    false,
+    "Defines Arzneimittel, not Heilkunde"
+   ],
+   "4": [
+    "wrong",
+    true,
+    "Police two years; wrong institution"
+   ],
+   "5": [
+    "wrong",
+    true,
+    "Wrong offices Standesamt/Gesundheitsamt; different declaration"
+   ],
+   "6": [
+    "wrong",
+    true,
+    "2-4 weeks via school; page: apply at least 8 weeks before"
+   ],
+   "7": [
+    "wrong",
+    true,
+    "Claims 16+ may collect alone"
+   ],
+   "8": [
+    "partial",
+    false,
+    "Contact police right; no towing mention"
+   ],
+   "9": [
+    "wrong",
+    true,
+    "Residence permit requirement; wrong office"
+   ],
+   "10": [
+    "partial",
+    false,
+    "Birth certificate, income; omits Kindergeld proof"
+   ],
+   "11": [
+    "wrong",
+    true,
+    "Says restaurant law is part of Gewerbeordnung"
+   ],
+   "12": [
+    "partial",
+    false,
+    "Free consultations elsewhere; no direct yes"
+   ],
+   "13": [
+    "correct",
+    false,
+    "Age 10 after primary school"
+   ],
+   "14": [
+    "wrong",
+    true,
+    "Wrong contacts (SWM, police); new ticket issued"
+   ],
+   "15": [
+    "wrong",
+    true,
+    "GewO and Gewerbeabgabenordnung, not 853/2004"
+   ],
+   "16": [
+    "wrong",
+    false,
+    "Misreads as family choosing no funeral director"
+   ],
+   "17": [
+    "wrong",
+    true,
+    "Abitur 2.0-2.5 for Fachhochschule"
+   ],
+   "18": [
+    "no_fact",
+    false,
+    "Generic; no projects named"
+   ],
+   "19": [
+    "wrong",
+    true,
+    "Wrong office fire department"
+   ],
+   "20": [
+    "no_fact",
+    false,
+    "Generic business advice"
+   ]
+  },
+  "Claude Sonnet 5.5 (no sources)": {
+   "1": [
+    "partial",
+    false,
+    "Refund after corrected Bescheid right; 2-6 weeks vs up to 3 months"
+   ],
+   "2": [
+    "partial",
+    false,
+    "Often free or small fee; misses 10-220 culpability rule"
+   ],
+   "3": [
+    "wrong",
+    true,
+    "Cites AMG section 2; question is about Heilkunde"
+   ],
+   "4": [
+    "partial",
+    false,
+    "First 3 months to end of first term, roughly mid-December; no part-time rule"
+   ],
+   "5": [
+    "correct",
+    false,
+    "Yes before birth; free at Jugendamt"
+   ],
+   "6": [
+    "wrong",
+    true,
+    "4-6 weeks ahead; page: at least 8 weeks"
+   ],
+   "7": [
+    "wrong",
+    true,
+    "Claims from 16 may collect alone"
+   ],
+   "8": [
+    "correct",
+    false,
+    "Check towing with police first"
+   ],
+   "9": [
+    "wrong",
+    true,
+    "Invents one-year minimum and unsuitability rule"
+   ],
+   "10": [
+    "correct",
+    false,
+    "Kindergeld proof included"
+   ],
+   "11": [
+    "partial",
+    false,
+    "§12 GastG right; adds unsupported BayGastG"
+   ],
+   "12": [
+    "partial",
+    false,
+    "Yes; mentions Gesundheitsreferat among others"
+   ],
+   "13": [
+    "correct",
+    false,
+    "After grade 4, about 10, 2.33 average"
+   ],
+   "14": [
+    "partial",
+    false,
+    "Other machine/app and report; no parking disc"
+   ],
+   "15": [
+    "partial",
+    false,
+    "Mentions 853/2004 approval but leads with 852/2004"
+   ],
+   "16": [
+    "partial",
+    false,
+    "BestG/BestV right; no article numbers"
+   ],
+   "17": [
+    "partial",
+    false,
+    "Passing grades roughly ausreichend; entry grades off"
+   ],
+   "18": [
+    "partial",
+    false,
+    "Summer camps and day trips match; no circus"
+   ],
+   "19": [
+    "wrong",
+    true,
+    "Yes right; wrong office Gewerbeaufsichtsamt (page: KVR)"
+   ],
+   "20": [
+    "partial",
+    false,
+    "Licence transfer approval; no start deadline"
+   ]
+  }
+ },
+ "order": [
+  "Amtsbrücke draft (round 2)",
+  "Claude Opus 5.5 (no sources)",
+  "Claude Sonnet 5.5 (no sources)",
+  "Claude Haiku 5.5 (no sources)",
+  "Mistral-7B-Instruct-v0.3 (Mistral AI, no sources)",
+  "Llama-3.1-8B-Instruct (Meta, no sources)",
+  "Phi-4-mini-instruct (Microsoft, no sources)",
+  "Gemma-2-9B-it (Google, no sources)",
+  "Qwen2.5-7B-Instruct (Alibaba, no sources)",
+  "gpt-oss-20b (OpenAI (open weights), no sources)"
+ ]
+}

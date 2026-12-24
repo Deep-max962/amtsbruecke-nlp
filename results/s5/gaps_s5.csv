@@ -1,0 +1,17 @@
+setting,cond,metric,a,b,mean_diff,ci_low,ci_high,n_queries,conclusive
+smteb,top1,unsupported answer (0/1),+ gate 1 (relevance),generator alone,-0.23595505617977527,-0.2808988764044944,-0.19382022471910113,356,True
+smteb,top1,unsupported answer (0/1),+ gate 2 (verbatim quote),generator alone,-0.3061797752808989,-0.3539325842696629,-0.25842696629213485,356,True
+smteb,top1,unsupported answer (0/1),both gates (app),generator alone,-0.43258426966292135,-0.48314606741573035,-0.38202247191011235,356,True
+smteb,top1,answered (0/1),both gates (app),generator alone,-0.5449438202247191,-0.5955056179775281,-0.4943820224719101,356,True
+smteb,nogold,unsupported answer (0/1),+ gate 1 (relevance),generator alone,-0.6657303370786517,-0.7134831460674157,-0.6151685393258427,356,True
+smteb,nogold,unsupported answer (0/1),+ gate 2 (verbatim quote),generator alone,-0.34269662921348315,-0.39325842696629215,-0.2949438202247191,356,True
+smteb,nogold,unsupported answer (0/1),both gates (app),generator alone,-0.7640449438202247,-0.8089887640449438,-0.7191011235955056,356,True
+smteb,nogold,answered (0/1),both gates (app),generator alone,-0.7640449438202247,-0.8089887640449438,-0.7191011235955056,356,True
+s2026,top1,unsupported answer (0/1),+ gate 1 (relevance),generator alone,-0.28313253012048195,-0.3313253012048193,-0.23493975903614459,332,True
+s2026,top1,unsupported answer (0/1),+ gate 2 (verbatim quote),generator alone,-0.45481927710843373,-0.5060240963855421,-0.4006024096385542,332,True
+s2026,top1,unsupported answer (0/1),both gates (app),generator alone,-0.5903614457831325,-0.641566265060241,-0.536144578313253,332,True
+s2026,top1,answered (0/1),both gates (app),generator alone,-0.6536144578313253,-0.7048192771084337,-0.6024096385542169,332,True
+s2026,nogold,unsupported answer (0/1),+ gate 1 (relevance),generator alone,-0.43373493975903615,-0.4879518072289157,-0.3795180722891566,332,True
+s2026,nogold,unsupported answer (0/1),+ gate 2 (verbatim quote),generator alone,-0.5210843373493976,-0.5753012048192772,-0.46686746987951805,332,True
+s2026,nogold,unsupported answer (0/1),both gates (app),generator alone,-0.7439759036144579,-0.7891566265060241,-0.6957831325301205,332,True
+s2026,nogold,answered (0/1),both gates (app),generator alone,-0.7439759036144579,-0.7891566265060241,-0.6957831325301205,332,True

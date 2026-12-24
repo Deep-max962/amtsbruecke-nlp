@@ -1,0 +1,15 @@
+{
+ "gen": "g17",
+ "generator": "Qwen/Qwen3-1.7B",
+ "k": 1,
+ "tau": 1.0,
+ "gate_reranker": "Qwen/Qwen3-Reranker-4B",
+ "rule": "max supported with both limits met",
+ "dev26": {
+  "supported": 0.0,
+  "unsupported": 0.0,
+  "answers_when_cannot": 0.0,
+  "useful": 0.6942148760330579
+ },
+ "chosen_on": "DEV-2026, before any v2 test answer"
+}

@@ -1,0 +1,133 @@
+Model name:                              Intel(R) Xeon(R) CPU @ 2.20GHz
+4
+               total        used        free      shared  buff/cache   available
+Mem:              31           0          26           0           4          30
+
+llama.cpp release b13265 llama-b13265-bin-ubuntu-x64.tar.gz
+gpt-oss-20b gpt-oss-20b-MXFP4.gguf 12.1 GB downloaded in 118s
+  gpt-oss-20b q1 52.6s tok=201
+  gpt-oss-20b q2 23.8s tok=128
+  gpt-oss-20b q3 23.3s tok=128
+  gpt-oss-20b q4 34.8s tok=191
+  gpt-oss-20b q5 101.0s tok=554
+  gpt-oss-20b q6 31.7s tok=174
+  gpt-oss-20b q7 32.5s tok=181
+  gpt-oss-20b q8 46.2s tok=258
+  gpt-oss-20b q9 42.9s tok=241
+  gpt-oss-20b q10 31.6s tok=171
+  gpt-oss-20b q11 31.7s tok=171
+  gpt-oss-20b q12 41.7s tok=225
+  gpt-oss-20b q13 33.0s tok=177
+  gpt-oss-20b q14 41.9s tok=229
+  gpt-oss-20b q15 70.1s tok=345
+  gpt-oss-20b q16 116.4s tok=621
+  gpt-oss-20b q17 35.9s tok=188
+  gpt-oss-20b q18 44.2s tok=235
+  gpt-oss-20b q19 30.2s tok=163
+  gpt-oss-20b q20 56.9s tok=226
+Llama-3.1-8B-Instruct Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf 4.9 GB downloaded in 34s
+  Llama-3.1-8B-Instruct q1 35.3s tok=71
+  Llama-3.1-8B-Instruct q2 16.8s tok=49
+  Llama-3.1-8B-Instruct q3 18.8s tok=59
+  Llama-3.1-8B-Instruct q4 14.6s tok=41
+  Llama-3.1-8B-Instruct q5 33.0s tok=103
+  Llama-3.1-8B-Instruct q6 24.7s tok=73
+  Llama-3.1-8B-Instruct q7 29.2s tok=92
+  Llama-3.1-8B-Instruct q8 24.6s tok=73
+  Llama-3.1-8B-Instruct q9 24.3s tok=76
+  Llama-3.1-8B-Instruct q10 48.8s tok=152
+  Llama-3.1-8B-Instruct q11 14.1s tok=41
+  Llama-3.1-8B-Instruct q12 37.5s tok=118
+  Llama-3.1-8B-Instruct q13 14.4s tok=41
+  Llama-3.1-8B-Instruct q14 26.1s tok=78
+  Llama-3.1-8B-Instruct q15 29.1s tok=93
+  Llama-3.1-8B-Instruct q16 32.0s tok=102
+  Llama-3.1-8B-Instruct q17 35.0s tok=108
+  Llama-3.1-8B-Instruct q18 25.1s tok=74
+  Llama-3.1-8B-Instruct q19 30.6s tok=95
+  Llama-3.1-8B-Instruct q20 58.5s tok=189
+Gemma-2-9B-it gemma-2-9b-it-Q4_K_M.gguf 5.8 GB downloaded in 58s
+  Gemma-2-9B-it q1 35.7s tok=59
+  Gemma-2-9B-it q2 28.9s tok=42
+  Gemma-2-9B-it q3 30.0s tok=47
+  Gemma-2-9B-it q4 21.5s tok=23
+  Gemma-2-9B-it q5 34.2s tok=56
+  Gemma-2-9B-it q6 29.1s tok=42
+  Gemma-2-9B-it q7 30.7s tok=48
+  Gemma-2-9B-it q8 33.7s tok=55
+  Gemma-2-9B-it q9 31.0s tok=49
+  Gemma-2-9B-it q10 36.5s tok=60
+  Gemma-2-9B-it q11 32.2s tok=51
+  Gemma-2-9B-it q12 28.7s tok=41
+  Gemma-2-9B-it q13 26.5s tok=35
+  Gemma-2-9B-it q14 32.1s tok=50
+  Gemma-2-9B-it q15 28.0s tok=41
+  Gemma-2-9B-it q16 37.1s tok=63
+  Gemma-2-9B-it q17 31.5s tok=45
+  Gemma-2-9B-it q18 32.3s tok=48
+  Gemma-2-9B-it q19 46.4s tok=45
+  Gemma-2-9B-it q20 42.0s tok=73
+Mistral-7B-Instruct-v0.3 Mistral-7B-Instruct-v0.3-Q4_K_M.gguf 4.4 GB downloaded in 34s
+  Mistral-7B-Instruct-v0.3 q1 34.1s tok=82
+  Mistral-7B-Instruct-v0.3 q2 20.7s tok=67
+  Mistral-7B-Instruct-v0.3 q3 18.5s tok=59
+  Mistral-7B-Instruct-v0.3 q4 17.2s tok=52
+  Mistral-7B-Instruct-v0.3 q5 32.9s tok=112
+  Mistral-7B-Instruct-v0.3 q6 22.7s tok=68
+  Mistral-7B-Instruct-v0.3 q7 21.2s tok=68
+  Mistral-7B-Instruct-v0.3 q8 26.8s tok=87
+  Mistral-7B-Instruct-v0.3 q9 30.1s tok=103
+  Mistral-7B-Instruct-v0.3 q10 43.7s tok=148
+  Mistral-7B-Instruct-v0.3 q11 35.7s tok=121
+  Mistral-7B-Instruct-v0.3 q12 33.0s tok=98
+  Mistral-7B-Instruct-v0.3 q13 23.4s tok=76
+  Mistral-7B-Instruct-v0.3 q14 38.1s tok=124
+  Mistral-7B-Instruct-v0.3 q15 20.6s tok=65
+  Mistral-7B-Instruct-v0.3 q16 29.1s tok=94
+  Mistral-7B-Instruct-v0.3 q17 28.1s tok=93
+  Mistral-7B-Instruct-v0.3 q18 24.3s tok=78
+  Mistral-7B-Instruct-v0.3 q19 21.3s tok=69
+  Mistral-7B-Instruct-v0.3 q20 84.4s tok=292
+Qwen2.5-7B-Instruct Qwen2.5-7B-Instruct-Q4_K_M.gguf 4.7 GB downloaded in 51s
+  Qwen2.5-7B-Instruct q1 35.8s tok=86
+  Qwen2.5-7B-Instruct q2 20.1s tok=63
+  Qwen2.5-7B-Instruct q3 29.2s tok=97
+  Qwen2.5-7B-Instruct q4 14.3s tok=39
+  Qwen2.5-7B-Instruct q5 33.1s tok=75
+  Qwen2.5-7B-Instruct q6 21.8s tok=64
+  Qwen2.5-7B-Instruct q7 15.8s tok=47
+  Qwen2.5-7B-Instruct q8 20.1s tok=59
+  Qwen2.5-7B-Instruct q9 22.2s tok=71
+  Qwen2.5-7B-Instruct q10 24.5s tok=76
+  Qwen2.5-7B-Instruct q11 23.4s tok=74
+  Qwen2.5-7B-Instruct q12 24.3s tok=74
+  Qwen2.5-7B-Instruct q13 22.5s tok=67
+  Qwen2.5-7B-Instruct q14 22.4s tok=61
+  Qwen2.5-7B-Instruct q15 21.8s tok=71
+  Qwen2.5-7B-Instruct q16 24.6s tok=80
+  Qwen2.5-7B-Instruct q17 24.5s tok=78
+  Qwen2.5-7B-Instruct q18 25.2s tok=76
+  Qwen2.5-7B-Instruct q19 24.6s tok=79
+  Qwen2.5-7B-Instruct q20 24.8s tok=78
+Phi-4-mini-instruct microsoft_Phi-4-mini-instruct-Q4_K_M.gguf 2.5 GB downloaded in 18s
+  Phi-4-mini-instruct q1 23.3s tok=99
+  Phi-4-mini-instruct q2 12.7s tok=70
+  Phi-4-mini-instruct q3 12.0s tok=67
+  Phi-4-mini-instruct q4 9.8s tok=53
+  Phi-4-mini-instruct q5 9.9s tok=54
+  Phi-4-mini-instruct q6 11.3s tok=63
+  Phi-4-mini-instruct q7 9.9s tok=54
+  Phi-4-mini-instruct q8 11.8s tok=61
+  Phi-4-mini-instruct q9 12.9s tok=70
+  Phi-4-mini-instruct q10 13.8s tok=75
+  Phi-4-mini-instruct q11 12.7s tok=69
+  Phi-4-mini-instruct q12 16.0s tok=88
+  Phi-4-mini-instruct q13 9.8s tok=53
+  Phi-4-mini-instruct q14 15.0s tok=82
+  Phi-4-mini-instruct q15 15.2s tok=85
+  Phi-4-mini-instruct q16 10.0s tok=56
+  Phi-4-mini-instruct q17 10.4s tok=55
+  Phi-4-mini-instruct q18 8.4s tok=43
+  Phi-4-mini-instruct q19 13.7s tok=76
+  Phi-4-mini-instruct q20 36.3s tok=202
+all done

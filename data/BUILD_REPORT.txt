@@ -1,0 +1,16 @@
+S-MTEB: 105 passages, 356 German queries, 356 relevance judgements
+S-2026: 1186 service entries (of 1211 saved) = 886 distinct pages after merging identical copies (the site repeats a service under each responsible office: 300 copies merged) + 828 distinct PDF forms with text (of 856; first 3000 characters) = 1714 documents
+S-2026: gold page replaced by its canonical copy for 114 queries; aliases in data/s2026/aliases.tsv
+S-2026: 332 distinct test queries (333 of 357 LHM test rows) have a gold official page; 2 test services have none
+dev split: 27 of 269 training services (seed 13), 49 passages, 176 distinct questions
+training: 1597 German questions from 242 services, 539 passages; 10 BM25 hard negatives each (other services only); BM25 puts the gold passage first for 55% of them
+
+Sanity baselines (German questions only; reference numbers that check the package, not the team's results):
+  smteb  BM25    nDCG@10 0.711  Recall@1 0.534  Recall@10 0.890  MRR@10 0.654
+  smteb  TF-IDF  nDCG@10 0.745  Recall@1 0.570  Recall@10 0.902  MRR@10 0.693
+  s2026  BM25    nDCG@10 0.554  Recall@1 0.395  Recall@10 0.714  MRR@10 0.503
+  s2026  TF-IDF  nDCG@10 0.544  Recall@1 0.373  Recall@10 0.723  MRR@10 0.487
+  dev    BM25    nDCG@10 0.787  Recall@1 0.631  Recall@10 0.932  MRR@10 0.740
+  dev    TF-IDF  nDCG@10 0.805  Recall@1 0.659  Recall@10 0.932  MRR@10 0.763
+
+BM25 check: on 100 S-2026 queries over the whole S-2026 corpus, scores equal bm25s 0.3.17 (method='lucene', k1=1.2, b=0.75) up to its constant factor 1/(k1+1) (max abs difference 1.4e-6), so the rankings are identical (checked 11 Dec 2026).

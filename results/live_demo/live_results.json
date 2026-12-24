@@ -1,0 +1,746 @@
+[
+ {
+  "question": "How do I register my new address in Munich?",
+  "draft_asked": false,
+  "status": "abstained",
+  "secs": 721.3,
+  "gate1": {
+   "score": 0.9914,
+   "tau": 1.0,
+   "tau_note": "chosen on the development questions searched over the whole site (stage 8): no lower threshold kept wrong answers under 10 %, so the assistant shows the closest pages and offers an unchecked draft",
+   "passed": false
+  },
+  "gate2": null,
+  "query_de": "Wie registriere ich meine neue Adresse in München?",
+  "alternatives": [
+   [
+    "Wohnsitzanmeldung",
+    0.991
+   ],
+   [
+    "Umschreibung Fahrzeug – von außerhalb nach München",
+    0.922
+   ],
+   [
+    "Wohnsitzanmeldung – Familie",
+    0.967
+   ]
+  ],
+  "answer": null,
+  "quote": null,
+  "doc": null,
+  "timings": {
+   "translate": 0.433,
+   "search": 0.364,
+   "rerank": 13.468
+  },
+  "error": null
+ },
+ {
+  "question": "How do I register my new address in Munich?",
+  "draft_asked": true,
+  "status": "draft",
+  "secs": 9.6,
+  "gate1": {
+   "score": 0.9914,
+   "tau": 1.0,
+   "tau_note": "chosen on the development questions searched over the whole site (stage 8): no lower threshold kept wrong answers under 10 %, so the assistant shows the closest pages and offers an unchecked draft",
+   "passed": false
+  },
+  "gate2": {
+   "passed": true,
+   "reason": "found word for word on the page",
+   "quote": "Die An- oder Ummeldung Ihres Wohnsitzes können Sie entweder online oder persönlich in einem der Bürgerbüros vornehmen.",
+   "page": 1
+  },
+  "query_de": "Wie registriere ich meine neue Adresse in München?",
+  "alternatives": [
+   [
+    "Wohnsitzanmeldung",
+    0.991
+   ],
+   [
+    "Umschreibung Fahrzeug – von außerhalb nach München",
+    0.922
+   ],
+   [
+    "Wohnsitzanmeldung – Familie",
+    0.967
+   ]
+  ],
+  "answer": "You can register your new address in Munich online or in person at a Bürgerbüro. If you register in person, you must appear yourself, but you can authorize someone else to do so. You need to provide proof of residence, a confirmation from the landlord or owner, and your personal identification documents. If you are moving into a new apartment, you must also bring your vehicle registration and inspection certificate. The address change in vehicle documents can be done for free, but there is a fee for address changes in vehicle papers (12,60 Euro).",
+  "quote": "Die An- oder Ummeldung Ihres Wohnsitzes können Sie entweder online oder persönlich in einem der Bürgerbüros vornehmen.",
+  "doc": "Wohnsitzanmeldung",
+  "timings": {
+   "translate": 0.433,
+   "search": 0.364,
+   "rerank": 13.468,
+   "generate": 9.519,
+   "verify": 0.002
+  },
+  "error": null
+ },
+ {
+  "question": "My car was towed away. Where can I get it back?",
+  "draft_asked": false,
+  "status": "abstained",
+  "secs": 9.8,
+  "gate1": {
+   "score": 0.9855,
+   "tau": 1.0,
+   "tau_note": "chosen on the development questions searched over the whole site (stage 8): no lower threshold kept wrong answers under 10 %, so the assistant shows the closest pages and offers an unchecked draft",
+   "passed": false
+  },
+  "gate2": null,
+  "query_de": "Mein Auto wurde abgeschleppt. Wo kann ich es zurückbekommen?",
+  "alternatives": [
+   [
+    "Abgeschleppte Fahrzeuge, zentrale Verwahrstelle",
+    0.985
+   ],
+   [
+    "Verlusterkl rung",
+    0.209
+   ],
+   [
+    "Kostenuebernahme autowrack",
+    0.275
+   ]
+  ],
+  "answer": null,
+  "quote": null,
+  "doc": null,
+  "timings": {
+   "translate": 0.128,
+   "search": 0.308,
+   "rerank": 9.31
+  },
+  "error": null
+ },
+ {
+  "question": "My car was towed away. Where can I get it back?",
+  "draft_asked": true,
+  "status": "draft",
+  "secs": 5.5,
+  "gate1": {
+   "score": 0.9855,
+   "tau": 1.0,
+   "tau_note": "chosen on the development questions searched over the whole site (stage 8): no lower threshold kept wrong answers under 10 %, so the assistant shows the closest pages and offers an unchecked draft",
+   "passed": false
+  },
+  "gate2": {
+   "passed": true,
+   "reason": "found word for word on the page",
+   "quote": "In München abgeschleppte Fahrzeuge befinden sich in der Regel in der zentralen Verwahrstelle der Polizei.",
+   "page": 1
+  },
+  "query_de": "Mein Auto wurde abgeschleppt. Wo kann ich es zurückbekommen?",
+  "alternatives": [
+   [
+    "Abgeschleppte Fahrzeuge, zentrale Verwahrstelle",
+    0.985
+   ],
+   [
+    "Verlusterkl rung",
+    0.209
+   ],
+   [
+    "Kostenuebernahme autowrack",
+    0.275
+   ]
+  ],
+  "answer": "You can retrieve your car from the central storage facility of the police. To do so, contact the police first. Required documents include a driver's license, vehicle registration, and a vehicle certificate. The cost starts from 200 Euros, depending on the distance and time of tow.",
+  "quote": "In München abgeschleppte Fahrzeuge befinden sich in der Regel in der zentralen Verwahrstelle der Polizei.",
+  "doc": "Abgeschleppte Fahrzeuge, zentrale Verwahrstelle",
+  "timings": {
+   "translate": 0.128,
+   "search": 0.308,
+   "rerank": 9.31,
+   "generate": 5.415,
+   "verify": 0.001
+  },
+  "error": null
+ },
+ {
+  "question": "How much does a new passport cost?",
+  "draft_asked": false,
+  "status": "abstained",
+  "secs": 12.1,
+  "gate1": {
+   "score": 0.906,
+   "tau": 1.0,
+   "tau_note": "chosen on the development questions searched over the whole site (stage 8): no lower threshold kept wrong answers under 10 %, so the assistant shows the closest pages and offers an unchecked draft",
+   "passed": false
+  },
+  "gate2": null,
+  "query_de": "Wie viel kostet ein neuer Pass?",
+  "alternatives": [
+   [
+    "Reiseausweis für Ausländer",
+    0.906
+   ],
+   [
+    "Zweitpass, weitere Reisepässe",
+    0.65
+   ],
+   [
+    "Verlust oder Diebstahl Reisepass",
+    0.596
+   ]
+  ],
+  "answer": null,
+  "quote": null,
+  "doc": null,
+  "timings": {
+   "translate": 0.095,
+   "search": 0.282,
+   "rerank": 11.643
+  },
+  "error": null
+ },
+ {
+  "question": "How much does a new passport cost?",
+  "draft_asked": true,
+  "status": "draft",
+  "secs": 9.8,
+  "gate1": {
+   "score": 0.906,
+   "tau": 1.0,
+   "tau_note": "chosen on the development questions searched over the whole site (stage 8): no lower threshold kept wrong answers under 10 %, so the assistant shows the closest pages and offers an unchecked draft",
+   "passed": false
+  },
+  "gate2": {
+   "passed": true,
+   "reason": "found word for word on the page",
+   "quote": "Gebührenrahmen\nPersonen ab 24 Jahren: 100 Euro\nPersonen unter 24 Jahren: 97 Euro\nBei subsidiär Schutzberechtigten und Resettlement-Flüchtlingen: 70 Euro (Personen ab 24 Jahre); 38 Euro (Personen unter 24 Jahre)",
+   "page": 1
+  },
+  "query_de": "Wie viel kostet ein neuer Pass?",
+  "alternatives": [
+   [
+    "Reiseausweis für Ausländer",
+    0.906
+   ],
+   [
+    "Zweitpass, weitere Reisepässe",
+    0.65
+   ],
+   [
+    "Verlust oder Diebstahl Reisepass",
+    0.596
+   ]
+  ],
+  "answer": "The cost of a new passport is 100 Euro for persons aged 24 or older, 97 Euro for persons under 24, and 70 Euro for subsidiär Schutzberechtigte and Resettlement-Flüchtlinge (for persons aged 24 or older) or 38 Euro for persons under 24.",
+  "quote": "Gebührenrahmen\nPersonen ab 24 Jahren: 100 Euro\nPersonen unter 24 Jahren: 97 Euro\nBei subsidiär Schutzberechtigten und Resettlement-Flüchtlingen: 70 Euro (Personen ab 24 Jahre); 38 Euro (Personen unter 24 Jahre)",
+  "doc": "Reiseausweis für Ausländer",
+  "timings": {
+   "translate": 0.095,
+   "search": 0.282,
+   "rerank": 11.643,
+   "generate": 9.704,
+   "verify": 0.001
+  },
+  "error": null
+ },
+ {
+  "question": "Can I get housing benefit for my rented flat?",
+  "draft_asked": false,
+  "status": "abstained",
+  "secs": 15.6,
+  "gate1": {
+   "score": 0.9601,
+   "tau": 1.0,
+   "tau_note": "chosen on the development questions searched over the whole site (stage 8): no lower threshold kept wrong answers under 10 %, so the assistant shows the closest pages and offers an unchecked draft",
+   "passed": false
+  },
+  "gate2": null,
+  "query_de": "Kann ich Wohngeld für meine gemietete Wohnung bekommen?",
+  "alternatives": [
+   [
+    "Wohngeld – Mietzuschuss für Mietwohnungen",
+    0.96
+   ],
+   [
+    "Wohngeld – Lastenzuschuss für Eigentumswohnungen",
+    0.949
+   ],
+   [
+    "Soziales Vermieten leicht gemacht Infoblatt",
+    0.976
+   ]
+  ],
+  "answer": null,
+  "quote": null,
+  "doc": null,
+  "timings": {
+   "translate": 0.139,
+   "search": 0.296,
+   "rerank": 15.149
+  },
+  "error": null
+ },
+ {
+  "question": "Can I get housing benefit for my rented flat?",
+  "draft_asked": true,
+  "status": "draft",
+  "secs": 9.2,
+  "gate1": {
+   "score": 0.9601,
+   "tau": 1.0,
+   "tau_note": "chosen on the development questions searched over the whole site (stage 8): no lower threshold kept wrong answers under 10 %, so the assistant shows the closest pages and offers an unchecked draft",
+   "passed": false
+  },
+  "gate2": {
+   "passed": true,
+   "reason": "found word for word on the page",
+   "quote": "Wohngeld können Sie als Mieter*in oder Heimbewohner*in (= Mietzuschuss) beantragen. Voraussetzung ist, dass Sie Ihren Lebensmittelpunkt (Hauptwohnsitz) in der Wohnung oder dem Heim haben.",
+   "page": 1
+  },
+  "query_de": "Kann ich Wohngeld für meine gemietete Wohnung bekommen?",
+  "alternatives": [
+   [
+    "Wohngeld – Mietzuschuss für Mietwohnungen",
+    0.96
+   ],
+   [
+    "Wohngeld – Lastenzuschuss für Eigentumswohnungen",
+    0.949
+   ],
+   [
+    "Soziales Vermieten leicht gemacht Infoblatt",
+    0.976
+   ]
+  ],
+  "answer": "Yes, you can apply for housing benefit (Wohngeld) for a rented flat. You must have your main residence (Hauptwohnsitz) in the rented flat. You need to apply at your local Wohngeldstelle. The benefit is granted retroactively from the month you submit your application. The application must be completed fully and all necessary documents submitted to ensure a quick decision.",
+  "quote": "Wohngeld können Sie als Mieter*in oder Heimbewohner*in (= Mietzuschuss) beantragen. Voraussetzung ist, dass Sie Ihren Lebensmittelpunkt (Hauptwohnsitz) in der Wohnung oder dem Heim haben.",
+  "doc": "Wohngeld – Mietzuschuss für Mietwohnungen",
+  "timings": {
+   "translate": 0.139,
+   "search": 0.296,
+   "rerank": 15.149,
+   "generate": 9.11,
+   "verify": 0.002
+  },
+  "error": null
+ },
+ {
+  "question": "How do I register my dog's death or give my dog away?",
+  "draft_asked": false,
+  "status": "abstained",
+  "secs": 12.2,
+  "gate1": {
+   "score": 0.9986,
+   "tau": 1.0,
+   "tau_note": "chosen on the development questions searched over the whole site (stage 8): no lower threshold kept wrong answers under 10 %, so the assistant shows the closest pages and offers an unchecked draft",
+   "passed": false
+  },
+  "gate2": null,
+  "query_de": "Wie kann ich den Tod meines Hundes registrieren oder meinen Hund verschenken?",
+  "alternatives": [
+   [
+    "Abmeldung eines Hundes",
+    0.999
+   ],
+   [
+    "Hund abmeldung",
+    0.994
+   ],
+   [
+    "Artenschutz: Haltung von besonders geschützten Tierarten",
+    0.943
+   ]
+  ],
+  "answer": null,
+  "quote": null,
+  "doc": null,
+  "timings": {
+   "translate": 0.207,
+   "search": 0.301,
+   "rerank": 11.656
+  },
+  "error": null
+ },
+ {
+  "question": "How do I register my dog's death or give my dog away?",
+  "draft_asked": true,
+  "status": "draft",
+  "secs": 6.3,
+  "gate1": {
+   "score": 0.9986,
+   "tau": 1.0,
+   "tau_note": "chosen on the development questions searched over the whole site (stage 8): no lower threshold kept wrong answers under 10 %, so the assistant shows the closest pages and offers an unchecked draft",
+   "passed": false
+  },
+  "gate2": {
+   "passed": true,
+   "reason": "found word for word on the page",
+   "quote": "Hundesteuersatzung der Landeshauptstadt München",
+   "page": 1
+  },
+  "query_de": "Wie kann ich den Tod meines Hundes registrieren oder meinen Hund verschenken?",
+  "alternatives": [
+   [
+    "Abmeldung eines Hundes",
+    0.999
+   ],
+   [
+    "Hund abmeldung",
+    0.994
+   ],
+   [
+    "Artenschutz: Haltung von besonders geschützten Tierarten",
+    0.943
+   ]
+  ],
+  "answer": "To register your dog's death, submit the 'Abmeldung eines Hundes' form via email, post, or fax, along with a death certificate and a copy of the abandonment contract. To give your dog away, submit the form along with a copy of the abandonment contract and a confirmation of the new residence. You must also return your Hundesteuermarke. The process may take up to three months during peak times.",
+  "quote": "Hundesteuersatzung der Landeshauptstadt München",
+  "doc": "Abmeldung eines Hundes",
+  "timings": {
+   "translate": 0.207,
+   "search": 0.301,
+   "rerank": 11.656,
+   "generate": 6.229,
+   "verify": 0.001
+  },
+  "error": null
+ },
+ {
+  "question": "Who clears the snow on the pavement in front of my house?",
+  "draft_asked": false,
+  "status": "abstained",
+  "secs": 14.1,
+  "gate1": {
+   "score": 0.9906,
+   "tau": 1.0,
+   "tau_note": "chosen on the development questions searched over the whole site (stage 8): no lower threshold kept wrong answers under 10 %, so the assistant shows the closest pages and offers an unchecked draft",
+   "passed": false
+  },
+  "gate2": null,
+  "query_de": "Wer klärt den Schnee auf dem Bürgersteig vor meinem Haus?",
+  "alternatives": [
+   [
+    "LHM Infoblatt Schneeraeumen",
+    0.991
+   ],
+   [
+    "Winterdienst und Schneeräumung",
+    0.984
+   ],
+   [
+    "Laubbeseitigung auf öffentlichen Verkehrsflächen",
+    0.543
+   ]
+  ],
+  "answer": null,
+  "quote": null,
+  "doc": null,
+  "timings": {
+   "translate": 0.161,
+   "search": 0.289,
+   "rerank": 13.631
+  },
+  "error": null
+ },
+ {
+  "question": "Who clears the snow on the pavement in front of my house?",
+  "draft_asked": true,
+  "status": "draft",
+  "secs": 9.5,
+  "gate1": {
+   "score": 0.9906,
+   "tau": 1.0,
+   "tau_note": "chosen on the development questions searched over the whole site (stage 8): no lower threshold kept wrong answers under 10 %, so the assistant shows the closest pages and offers an unchecked draft",
+   "passed": false
+  },
+  "gate2": {
+   "passed": true,
+   "reason": "found word for word on the page",
+   "quote": "Grundstückseigentümer*innen im Vollanschlussgebiet des Münchner Stadtgebiets (innerhalb des Mittleren Rings und im Kernbereich von Pasing) von der Räum -und Streupflicht von Gehwegen befreit.",
+   "page": 1
+  },
+  "query_de": "Wer klärt den Schnee auf dem Bürgersteig vor meinem Haus?",
+  "alternatives": [
+   [
+    "LHM Infoblatt Schneeraeumen",
+    0.991
+   ],
+   [
+    "Winterdienst und Schneeräumung",
+    0.984
+   ],
+   [
+    "Laubbeseitigung auf öffentlichen Verkehrsflächen",
+    0.543
+   ]
+  ],
+  "answer": "The snow clearing on the pavement in front of your house is typically the responsibility of the property owner. If you are a tenant, you may be required to assist in clearing the snow, but this is usually done through a contractual agreement. If the property owner has entrusted the snow clearing to a house management service, it is recommended to regularly check if this service is performed correctly to avoid liability in case of damages.",
+  "quote": "Grundstückseigentümer*innen im Vollanschlussgebiet des Münchner\nStadtgebiets (innerhalb des Mittleren Rings und im Kernbereich von Pasing) von der Räum -und\nStreupflicht von Gehwegen befreit.",
+  "doc": "LHM Infoblatt Schneeraeumen",
+  "timings": {
+   "translate": 0.161,
+   "search": 0.289,
+   "rerank": 13.631,
+   "generate": 9.401,
+   "verify": 0.001
+  },
+  "error": null
+ },
+ {
+  "question": "Which beer garden has the cheapest beer?",
+  "draft_asked": false,
+  "status": "abstained",
+  "secs": 12.4,
+  "gate1": {
+   "score": 0.0003,
+   "tau": 1.0,
+   "tau_note": "chosen on the development questions searched over the whole site (stage 8): no lower threshold kept wrong answers under 10 %, so the assistant shows the closest pages and offers an unchecked draft",
+   "passed": false
+  },
+  "gate2": null,
+  "query_de": "Welcher Biergarten hat das billigste Bier?",
+  "alternatives": [
+   [
+    "Schloss Kempfenhausen",
+    0.0
+   ],
+   [
+    "Schloss Kempfenhausen",
+    0.0
+   ],
+   [
+    "Rauchverbot in Gaststätten und Diskotheken – Kontrolle",
+    0.0
+   ]
+  ],
+  "answer": null,
+  "quote": null,
+  "doc": null,
+  "timings": {
+   "translate": 0.128,
+   "search": 0.283,
+   "rerank": 11.963
+  },
+  "error": null
+ },
+ {
+  "question": "Which beer garden has the cheapest beer?",
+  "draft_asked": true,
+  "status": "abstained",
+  "secs": 2.1,
+  "gate1": {
+   "score": 0.0003,
+   "tau": 1.0,
+   "tau_note": "chosen on the development questions searched over the whole site (stage 8): no lower threshold kept wrong answers under 10 %, so the assistant shows the closest pages and offers an unchecked draft",
+   "passed": false
+  },
+  "gate2": {
+   "passed": false,
+   "reason": "the quote is shorter than 15 characters",
+   "quote": "",
+   "page": null
+  },
+  "query_de": "Welcher Biergarten hat das billigste Bier?",
+  "alternatives": [
+   [
+    "Schloss Kempfenhausen",
+    0.0
+   ],
+   [
+    "Schloss Kempfenhausen",
+    0.0
+   ],
+   [
+    "Rauchverbot in Gaststätten und Diskotheken – Kontrolle",
+    0.0
+   ]
+  ],
+  "answer": null,
+  "quote": null,
+  "doc": null,
+  "timings": {
+   "translate": 0.128,
+   "search": 0.283,
+   "rerank": 11.963,
+   "generate": 2.01,
+   "verify": 0.0
+  },
+  "error": null
+ },
+ {
+  "question": "Wie melde ich meinen Wohnsitz in München an?",
+  "draft_asked": false,
+  "status": "abstained",
+  "secs": 15.4,
+  "gate1": {
+   "score": 0.9914,
+   "tau": 1.0,
+   "tau_note": "chosen on the development questions searched over the whole site (stage 8): no lower threshold kept wrong answers under 10 %, so the assistant shows the closest pages and offers an unchecked draft",
+   "passed": false
+  },
+  "gate2": null,
+  "query_de": "Wie melde ich meinen Wohnsitz in München an?",
+  "alternatives": [
+   [
+    "Wohnsitzanmeldung",
+    0.991
+   ],
+   [
+    "Wohnsitzanmeldung – Familie",
+    0.974
+   ],
+   [
+    "Umschreibung Fahrzeug – von außerhalb nach München",
+    0.897
+   ]
+  ],
+  "answer": null,
+  "quote": null,
+  "doc": null,
+  "timings": {
+   "translate": 0.0,
+   "search": 0.159,
+   "rerank": 15.216
+  },
+  "error": null
+ },
+ {
+  "question": "Wie melde ich meinen Wohnsitz in München an?",
+  "draft_asked": true,
+  "status": "draft",
+  "secs": 7.6,
+  "gate1": {
+   "score": 0.9914,
+   "tau": 1.0,
+   "tau_note": "chosen on the development questions searched over the whole site (stage 8): no lower threshold kept wrong answers under 10 %, so the assistant shows the closest pages and offers an unchecked draft",
+   "passed": false
+  },
+  "gate2": {
+   "passed": true,
+   "reason": "found word for word on the page",
+   "quote": "Die An- oder Ummeldung Ihres Wohnsitzes können Sie entweder online oder persönlich in einem der Bürgerbüros vornehmen.",
+   "page": 1
+  },
+  "query_de": "Wie melde ich meinen Wohnsitz in München an?",
+  "alternatives": [
+   [
+    "Wohnsitzanmeldung",
+    0.991
+   ],
+   [
+    "Wohnsitzanmeldung – Familie",
+    0.974
+   ],
+   [
+    "Umschreibung Fahrzeug – von außerhalb nach München",
+    0.897
+   ]
+  ],
+  "answer": "Sie können Ihre Wohnsitzanmeldung online oder persönlich in einem Bürgerbüro vornehmen. Bei der persönlichen Anmeldung müssen Sie selbst erscheinen, können aber auch eine bevollmächtigte Person beauftragen. Für die Anmeldung müssen Sie das Ausweisdokument aller meldepflichtigen Personen sowie eine Bestätigung des Wohnungsgebers vorlegen.",
+  "quote": "Die An- oder Ummeldung Ihres Wohnsitzes können Sie entweder online oder persönlich in einem der Bürgerbüros vornehmen.",
+  "doc": "Wohnsitzanmeldung",
+  "timings": {
+   "translate": 0.0,
+   "search": 0.159,
+   "rerank": 15.216,
+   "generate": 7.563,
+   "verify": 0.001
+  },
+  "error": null
+ },
+ {
+  "question": "I lost my residence permit card. What do I do?",
+  "draft_asked": false,
+  "status": "abstained",
+  "secs": 12.3,
+  "gate1": {
+   "score": 0.9726,
+   "tau": 1.0,
+   "tau_note": "chosen on the development questions searched over the whole site (stage 8): no lower threshold kept wrong answers under 10 %, so the assistant shows the closest pages and offers an unchecked draft",
+   "passed": false
+  },
+  "gate2": null,
+  "query_de": "Ich habe meine Aufenthaltserlaubniskarte verloren. Was soll ich tun?",
+  "alternatives": [
+   [
+    "Verlust von Aufenthalts- oder Ausweisdokumenten",
+    0.973
+   ],
+   [
+    "Verlust oder Diebstahl Personalausweis",
+    0.593
+   ],
+   [
+    "Infoflyer BKA wiederaufgefundenes Ausweisdokument",
+    0.714
+   ]
+  ],
+  "answer": null,
+  "quote": null,
+  "doc": null,
+  "timings": {
+   "translate": 0.149,
+   "search": 0.307,
+   "rerank": 11.748
+  },
+  "error": null
+ },
+ {
+  "question": "I lost my residence permit card. What do I do?",
+  "draft_asked": true,
+  "status": "draft",
+  "secs": 7.5,
+  "gate1": {
+   "score": 0.9726,
+   "tau": 1.0,
+   "tau_note": "chosen on the development questions searched over the whole site (stage 8): no lower threshold kept wrong answers under 10 %, so the assistant shows the closest pages and offers an unchecked draft",
+   "passed": false
+  },
+  "gate2": {
+   "passed": true,
+   "reason": "found word for word on the page",
+   "quote": "Melden Sie uns den Verlust oder Widerruf eines Verlustes online oder per Post. Sie können die Meldung für Ihre eigenen Ausweisdokumente und für die Ihrer minderjährigen Kinder vornehmen.",
+   "page": 1
+  },
+  "query_de": "Ich habe meine Aufenthaltserlaubniskarte verloren. Was soll ich tun?",
+  "alternatives": [
+   [
+    "Verlust von Aufenthalts- oder Ausweisdokumenten",
+    0.973
+   ],
+   [
+    "Verlust oder Diebstahl Personalausweis",
+    0.593
+   ],
+   [
+    "Infoflyer BKA wiederaufgefundenes Ausweisdokument",
+    0.714
+   ]
+  ],
+  "answer": "You should report the loss of your residence permit card to the Service Center for Migration and Citizenship. You can do this online or by post. You will receive a date to reapply for the document. The reapplication may take up to 12 weeks. You will need to provide proof of the loss and other required documents.",
+  "quote": "Melden Sie uns den Verlust oder Widerruf eines Verlustes\nonline\noder per Post. Sie können die Meldung für Ihre eigenen Ausweisdokumente und für die Ihrer minderjährigen Kinder vornehmen.",
+  "doc": "Verlust von Aufenthalts- oder Ausweisdokumenten",
+  "timings": {
+   "translate": 0.149,
+   "search": 0.307,
+   "rerank": 11.748,
+   "generate": 7.435,
+   "verify": 0.001
+  },
+  "error": null
+ },
+ {
+  "question": "Where can I apply for a parking permit for residents?",
+  "draft_asked": false,
+  "status": "error",
+  "secs": 0.8,
+  "gate1": null,
+  "gate2": null,
+  "query_de": null,
+  "alternatives": [],
+  "answer": null,
+  "quote": null,
+  "doc": null,
+  "timings": null,
+  "error": "AppError('The upstream Gradio app has raised an exception but has not enabled verbose error reporting. To enable, set show_error=True in launch().')"
+ }
+]

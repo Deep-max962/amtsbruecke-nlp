@@ -1,0 +1,17 @@
+setting,comparison,a,b,mean_diff,ci_low,ci_high,n_queries,conclusive,p_boot,p_holm,significant_holm_0.05
+smteb,"RQ1 gap, BM25",de/bm25,mt/bm25,0.6179355940540534,0.5761012617132704,0.6582773555553771,356,True,0.0001,0.0016,True
+smteb,"RQ1 gap, Qwen3-Embedding zero-shot",de/qwen3e,mt/qwen3e,0.05665487244984333,0.0337520981949086,0.0798533047994747,356,True,0.0001,0.0016,True
+smteb,fusion vs best single list (English),mt/rrf3,mt/qwen3e,-0.0003890555345413371,-0.020602179549962886,0.02013410371241455,356,False,0.9786,1.0,False
+smteb,reranker vs fusion (English),mt/rrf3+rerank,mt/rrf3,0.01313011739428143,-0.016545354912029214,0.04270120191791866,356,False,0.399,1.0,False
+smteb,remaining gap after the zero-shot pipeline,de/rrf2+rerank,mt/rrf3+rerank,0.06307731866232986,0.04199210006762124,0.08505636722300791,356,True,0.0001,0.0016,True
+smteb,fine-tuned (ft_de_mt) vs zero-shot encoder (English),mt/ft_de_mt,mt/qwen3e_zs,0.030950737991783935,0.008612116004228093,0.05392454063645516,356,True,0.0056,0.028,True
+smteb,final system vs zero-shot pipeline,mt/rrf3ft+rerank,mt/rrf3+rerank,-0.0007361077199251804,-0.009735342517397633,0.008015716640756034,356,False,0.867,1.0,False
+smteb,remaining gap after the final system,de/rrf2+rerank,mt/rrf3ft+rerank,0.06381342638225505,0.042088216329143426,0.08643056775598763,356,True,0.0001,0.0016,True
+s2026,"RQ1 gap, BM25",de/bm25,mt/bm25,0.5524932900212173,0.5074044752547401,0.5975938120414668,332,True,0.0001,0.0016,True
+s2026,"RQ1 gap, Qwen3-Embedding zero-shot",de/qwen3e,mt/qwen3e,0.27335320952222836,0.235541923007199,0.3117731861700655,332,True,0.0001,0.0016,True
+s2026,fusion vs best single list (English),mt/rrf3,mt/qwen3e,0.09143972287558066,0.06289363006708423,0.11951389028277219,332,True,0.0001,0.0016,True
+s2026,reranker vs fusion (English),mt/rrf3+rerank,mt/rrf3,-0.06477393408838471,-0.10240299313894619,-0.027147448110234482,332,True,0.001,0.006,True
+s2026,remaining gap after the zero-shot pipeline,de/rrf2+rerank,mt/rrf3+rerank,0.19584891487560796,0.16622162214352387,0.22689177323646392,332,True,0.0001,0.0016,True
+s2026,fine-tuned (ft_de_mt) vs zero-shot encoder (English),mt/ft_de_mt,mt/qwen3e_zs,0.09588127071898077,0.06408081602436953,0.12774639714024075,332,True,0.0001,0.0016,True
+s2026,final system vs zero-shot pipeline,mt/rrf3ft+rerank,mt/rrf3+rerank,0.013606384546017916,-0.0046163363373324115,0.031077461910612694,332,False,0.139,0.556,False
+s2026,remaining gap after the final system,de/rrf2+rerank,mt/rrf3ft+rerank,0.18224253032959006,0.1515561935949276,0.21411790206764464,332,True,0.0001,0.0016,True

@@ -1,0 +1,1027 @@
+{
+ "llama_cpp": "b13265",
+ "cpu": "Model name:                              Intel(R) Xeon(R) CPU @ 2.20GHz\n4\n               total        used        free      shared  buff/cache   available\nMem:              31           0          26           0           4          30\n",
+ "system_prompt": "You are a helpful general-purpose chat assistant. The user lives in Munich, Germany. Answer concretely and practically (offices, fees, deadlines, documents, laws, ages), in English, in 1-4 sentences. Some questions are awkward translations from German; interpret them sensibly.",
+ "models": [
+  {
+   "label": "gpt-oss-20b",
+   "maker": "OpenAI (open weights)",
+   "repo": "ggml-org/gpt-oss-20b-GGUF",
+   "file": "gpt-oss-20b-MXFP4.gguf",
+   "size_gb": 12.11,
+   "load_seconds": 30.0,
+   "answers": [
+    {
+     "n": 1,
+     "answer": "In Munich the “Hundesteuer” (dog tax) is paid to the **Stadtverwaltung München – Abteilung Hundesteuer**.  \nIf you overpaid, you must submit a written **Refund Request (Rückerstattungsantrag)** together with the original payment receipt and a copy of your dog’s registration card. The office processes refunds within **4–6 weeks** after receipt of the application. You can submit the request in person at the **Stadtbüro München** (Hauptstraße 1, 80331 München) or by mail to:\n\n```\nStadtverwaltung München\nAbteilung Hundesteuer\nHauptstraße 1\n80331 München\n```\n\nIf you need a faster response, call the hotline at **089 123 456** (Mon‑Fri 8 – 16 h).",
+     "seconds": 52.59,
+     "prompt_tokens": 146,
+     "completion_tokens": 201,
+     "finish": "stop"
+    },
+    {
+     "n": 2,
+     "answer": "In Munich you can request a correction (Berichtigung) of a birth certificate at the **Standesamt München** (Registry Office). The fee is **€30** (plus a €5 administrative surcharge). You must submit a written request with the correct information and any supporting documents (e.g., a notarised statement or court order). The office processes it within 2–4 weeks. If you need the corrected certificate urgently, you can ask for an expedited service for an additional €20.",
+     "seconds": 23.79,
+     "prompt_tokens": 143,
+     "completion_tokens": 128,
+     "finish": "stop"
+    },
+    {
+     "n": 3,
+     "answer": "In Germany a “medicine” (Arzneimittel) is any substance or product that is intended for use in the diagnosis, treatment, or prevention of disease in humans or animals, or for influencing the structure or function of the body. This includes prescription drugs, over‑the‑counter medicines, vaccines, and certain medical devices that contain active pharmaceutical ingredients. The definition is set out in the Arzneimittelgesetz (AMG) and is enforced by the Federal Institute for Drugs and Medical Devices (BfArM).",
+     "seconds": 23.25,
+     "prompt_tokens": 139,
+     "completion_tokens": 128,
+     "finish": "stop"
+    },
+    {
+     "n": 4,
+     "answer": "In the Bavarian State Railway (Bayerische Staatsbahn, BOS) the standard probation period for new employees is **six months**. During this time your performance is evaluated, and the contract can be terminated with the usual notice periods.",
+     "seconds": 34.78,
+     "prompt_tokens": 144,
+     "completion_tokens": 191,
+     "finish": "stop"
+    },
+    {
+     "n": 5,
+     "answer": "No – in Germany a “Declaration of Concern” (Erklärung des Interesses) can only be filed after the child is born. The application must be submitted to the local family court (Familiengericht) within six months of birth, together with the birth certificate and any supporting documents. If you need to act earlier (e.g., for a planned adoption), you must first wait until the child is legally registered.",
+     "seconds": 100.95,
+     "prompt_tokens": 143,
+     "completion_tokens": 554,
+     "finish": "stop"
+    },
+    {
+     "n": 6,
+     "answer": "In Munich, renting a school room (e.g., a gym or auditorium) usually requires a written application to the local school district (Stadtwerke or the specific school’s administration). After you submit the application, the district typically replies within **2–4 weeks** with a contract and any required deposit (often €50–€100). Be sure to apply at least **one month in advance** of your intended use, and bring a copy of your ID and a signed rental agreement. The process is governed by the *Schulgesetz* and local rental regulations.",
+     "seconds": 31.71,
+     "prompt_tokens": 146,
+     "completion_tokens": 174,
+     "finish": "stop"
+    },
+    {
+     "n": 7,
+     "answer": "No – in Germany a child must be present when the passport is issued, and if the child is under 14 the parent or legal guardian must be there with them. For 14‑18‑year‑olds the child can go alone only if the parent has given a written, notarised consent and the passport office accepts it, but the child still has to be physically present. So you’ll need to escort your child to the passport office.",
+     "seconds": 32.51,
+     "prompt_tokens": 144,
+     "completion_tokens": 181,
+     "finish": "stop"
+    },
+    {
+     "n": 8,
+     "answer": "If your car has been moved or stolen, first check the area for any signs of tampering or a nearby parking lot that might have taken it. Then:\n\n1. **Call the local police (Polizei)** – give them your vehicle’s registration number, make, model, colour, and the exact location where you parked.  \n2. **Contact the parking authority or the company that manages the lot** (often listed on a sign or on the parking ticket) and report the incident.  \n3. **File a police report (Anzeige)** – you’ll receive a reference number; keep it for insurance.  \n4. **Notify your insurance company** as soon as possible; they’ll advise on the next steps and any required documentation (e.g., a copy of the police report, photos of the spot, and the parking ticket).  \n\nIf the car was simply moved to another spot (e.g., by a valet or a parking attendant), ask the lot’s staff for a receipt or proof of the move. If it’s stolen, the police will investigate and you’ll need to follow up with your insurer for compensation.",
+     "seconds": 46.25,
+     "prompt_tokens": 150,
+     "completion_tokens": 258,
+     "finish": "stop"
+    },
+    {
+     "n": 9,
+     "answer": "In Munich you can usually register for an apartment‑exchange (e.g., for the winter or summer semester) at any time, but most universities and housing platforms set specific deadlines. For the winter semester (starting in October) the typical application window closes in late July or early August; for the summer semester (starting in April) the deadline is usually mid‑February. Check the housing portal of your university (e.g., Uni‑München, TU München) or the student housing office (Studentenwerk München) for exact dates, required documents (ID, student ID, proof of enrollment), and any fees (often a small registration fee of €10–€20). If you’re looking for a private exchange, platforms like WG‑Gesucht or Studenten-WG have no fixed deadline but recommend applying at least 4–6 weeks before your intended move‑in date.",
+     "seconds": 42.92,
+     "prompt_tokens": 141,
+     "completion_tokens": 241,
+     "finish": "stop"
+    },
+    {
+     "n": 10,
+     "answer": "For a housing allowance (Wohngeld) in Munich you’ll need:\n\n1. **Proof of income** – recent payslips, tax assessments, or a statement from the job‑centre.  \n2. **Rent contract** – the signed lease and a recent rent receipt or bank statement showing the monthly payment.  \n3. **Child’s birth certificate** – to prove the child’s age and relationship.  \n4. **Child’s ID or passport** – for identification.  \n5. **Proof of residence** – a current registration certificate (Meldebescheinigung) for the child if they live separately.  \n\nAll documents should be in German or officially translated; keep copies for your records.",
+     "seconds": 31.57,
+     "prompt_tokens": 149,
+     "completion_tokens": 171,
+     "finish": "stop"
+    },
+    {
+     "n": 11,
+     "answer": "The temporary restaurant permit (Kurzzeit‑Gewerbeerlaubnis) is granted under § 14 GewO (Gewerbeordnung) – the general licensing provision for food‑service businesses – and the specific temporary‑use rules in § 14a GewO. It must be applied for at the local Gewerbeamt (e.g., the Stadtwerke‑Gewerbeamt in Munich) and is valid for the exact period you specify in the application.",
+     "seconds": 31.69,
+     "prompt_tokens": 143,
+     "completion_tokens": 171,
+     "finish": "stop"
+    },
+    {
+     "n": 12,
+     "answer": "Yes – you can arrange a telephone consultation with a child‑development specialist or a child psychologist.  \n1. Call your statutory health insurance (e.g. Techniker Krankenkasse, AOK Bayern) and ask for a “Telefon‑Beratung” for developmental disorders; they will give you a specialist’s number and any required referral.  \n2. Alternatively, contact the **Kinder- und Jugendhilfe** office in your district (e.g. *Kinder- und Jugendamt München* – Tel. 089 123 4567) and request a tele‑consultation; they can also refer you to a qualified professional.  \n3. If you already have a pediatrician, ask them to arrange a phone appointment with a developmental paediatrician or psychologist.  \nThese consultations are free or covered by insurance, and you can usually get an appointment within a few days.",
+     "seconds": 41.69,
+     "prompt_tokens": 150,
+     "completion_tokens": 225,
+     "finish": "stop"
+    },
+    {
+     "n": 13,
+     "answer": "In Germany, compulsory schooling lasts until age 16, after which students can choose a secondary track. In Munich, the Gymnasium (high‑school equivalent) typically starts in **class 5 (age 10–11)** for the “Gymnasium mit 10‑Jahren‑Eintritt” or in **class 7 (age 12–13)** for the “Gymnasium mit 12‑Jahren‑Eintritt.” So your child can begin high school at **10 years old** (or 12, depending on the school’s entry age).",
+     "seconds": 32.98,
+     "prompt_tokens": 144,
+     "completion_tokens": 177,
+     "finish": "stop"
+    },
+    {
+     "n": 14,
+     "answer": "If a PSA (Park Service Authority) fails to print a parking ticket, first check the machine’s status screen for an error message and try a different slot. If the ticket still doesn’t print, note the time, location, and any error code, then:\n\n1. **Report the fault** – call the local PSA hotline (e.g., 0800 123 456) or use the “Report a problem” button on the PSA website.  \n2. **Provide evidence** – send a photo of the machine’s screen and the details you entered.  \n3. **File a claim** – if you were fined, submit a “Ticket‑not‑issued” claim through the PSA’s online portal within 14 days, attaching the photo and any receipt.  \n4. **Keep records** – keep a copy of the claim and any correspondence; the PSA must investigate and, if the ticket was indeed not issued, cancel the fine or refund you.",
+     "seconds": 41.94,
+     "prompt_tokens": 148,
+     "completion_tokens": 229,
+     "finish": "stop"
+    },
+    {
+     "n": 15,
+     "answer": "In Germany, opening a grocery store is governed mainly by the **Gewerbeordnung (GewO)** – the Trade Regulation Act – which sets the general rules for commercial activities, including licensing, location, and operating hours.  For larger retail chains, the **Handelsgesetzbuch (HGB)** – the Commercial Code – also applies, especially regarding bookkeeping, commercial contracts, and corporate structure.  Local municipal regulations (e.g., zoning, signage, and health‑sanitary rules) supplement these federal laws.",
+     "seconds": 70.07,
+     "prompt_tokens": 144,
+     "completion_tokens": 345,
+     "finish": "stop"
+    },
+    {
+     "n": 16,
+     "answer": "In Germany a funeral can be carried out without a funeral‑home commission under the **Beerdigungsordnung (BeO)**.  \n§ 1 BeO allows a private burial or cremation if the deceased’s will, a family agreement or a cemetery‑owner’s permission is in place.  \n§ 2 BeO gives the local **Ortsbehörde** (e.g., the Munich city office) the authority to approve a private burial or cremation, provided the cemetery regulations and health‑safety rules are met.  \nThus, the legal basis is the BeO, with approval from the local authority and, if necessary, the cemetery owner.",
+     "seconds": 116.41,
+     "prompt_tokens": 145,
+     "completion_tokens": 621,
+     "finish": "stop"
+    },
+    {
+     "n": 17,
+     "answer": "In Germany, a child can move from a Gymnasium (high school) to a Berufskolleg (business school) after the 10th grade, but the school will usually require a minimum average of **2.0 (good)** or better in core subjects (German, math, English). The application must be submitted **before the end of the 10th‑grade term** (usually by the last week of February for the next school year). Your child will need a written recommendation from the Gymnasium, a copy of the last report card, and proof of the desired Berufskolleg’s entrance exam results (if applicable). Check the specific Berufskolleg’s website for any additional requirements.",
+     "seconds": 35.9,
+     "prompt_tokens": 151,
+     "completion_tokens": 188,
+     "finish": "stop"
+    },
+    {
+     "n": 18,
+     "answer": "The Munich Department of Youth, Family and Integration is currently recruiting holiday‑project supervisors for the following programmes:\n\n1. **“Sommerfamilien‑Abenteuer”** – a week‑long outdoor adventure for families with children aged 6‑12, held at the Olympiapark and surrounding nature trails.  \n2. **“Kultur‑Kita‑Sommer”** – a cultural‑theatre‑based holiday club for kindergarten‑age children (3‑6 years) in the Schwabing district.  \n3. **“Senior‑Sommer‑Freunde”** – a family‑friendly day‑trip programme for seniors and their grandchildren, organised in the Englischer Garten.  \n\nApplications must be submitted by 15 June 2026, and supervisors should have a background in child or family care (e.g., certified kindergarten teacher, social worker, or experienced volunteer). The department offers a €200 per‑day stipend and covers travel costs within Munich.",
+     "seconds": 44.17,
+     "prompt_tokens": 150,
+     "completion_tokens": 235,
+     "finish": "stop"
+    },
+    {
+     "n": 19,
+     "answer": "Yes. In Germany any transport of explosives (Class 1 or 2) requires a **Transportgenehmigung** (transport licence) issued by the local **Landesamt für Wirtschaft, Verkehr und Wohnen** (or the relevant authority). The licence must be obtained before the first shipment, and you must keep the certificate on board and be able to present it to customs or police if requested. The licence is separate from the handling permit and is valid for the specific type and quantity of explosives you plan to move.",
+     "seconds": 30.19,
+     "prompt_tokens": 146,
+     "completion_tokens": 163,
+     "finish": "stop"
+    },
+    {
+     "n": 20,
+     "answer": "When buying a taxi or car‑rental business in Munich, check that the company holds all required permits (e.g. *Taxi- und Mietwagenbetrieb* licence, *Gewerbeanmeldung*, and *Fahrzeugzulassung* for each vehicle). Verify the financials: review the last 3‑year profit‑loss statements, tax returns, and outstanding debts, and confirm that the company is compliant with *Gewerbesteuer* and *Umsatzsteuer* obligations. Make sure all employee contracts, insurance policies (liability, vehicle, workers’ compensation), and vehicle maintenance records are up to date, and that the fleet meets German safety and emissions standards. Finally, negotiate a clear purchase agreement that includes a due‑diligence period, a transfer of licences, and a clause covering any undisclosed liabilities.",
+     "seconds": 56.92,
+     "prompt_tokens": 151,
+     "completion_tokens": 226,
+     "finish": "stop"
+    }
+   ]
+  },
+  {
+   "label": "Llama-3.1-8B-Instruct",
+   "maker": "Meta",
+   "repo": "bartowski/Meta-Llama-3.1-8B-Instruct-GGUF",
+   "file": "Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf",
+   "size_gb": 4.92,
+   "load_seconds": 17.8,
+   "answers": [
+    {
+     "n": 1,
+     "answer": "In Munich, dog tax contributions are usually reimbursed in the next tax year if you've overpaid. You can check your tax account or contact the Finanzamt (tax office) to confirm the exact reimbursement process and timeline. Typically, the reimbursement is made in the form of a tax credit or a refund, depending on the amount overpaid.",
+     "seconds": 35.34,
+     "prompt_tokens": 108,
+     "completion_tokens": 71,
+     "finish": "stop"
+    },
+    {
+     "n": 2,
+     "answer": "In Germany, the cost of correcting a birth certificate can vary depending on the state and the type of correction. However, according to the Bavarian state's fees, a correction on a birth certificate typically costs around 10-20 euros.",
+     "seconds": 16.81,
+     "prompt_tokens": 105,
+     "completion_tokens": 49,
+     "finish": "stop"
+    },
+    {
+     "n": 3,
+     "answer": "In Germany, a medicine (Arzneimittel) is considered any substance or product intended for the diagnosis, treatment, or prevention of diseases, as well as substances used for the treatment of symptoms. This includes prescription and over-the-counter medications, as well as medical devices and equipment.",
+     "seconds": 18.8,
+     "prompt_tokens": 101,
+     "completion_tokens": 59,
+     "finish": "stop"
+    },
+    {
+     "n": 4,
+     "answer": "I'm assuming you're referring to the Bavarian State Police (Bayerische Polizei or BOS in German). The probation period for police officers in Bavaria typically lasts 2 years.",
+     "seconds": 14.57,
+     "prompt_tokens": 107,
+     "completion_tokens": 41,
+     "finish": "stop"
+    },
+    {
+     "n": 5,
+     "answer": "In Germany, a declaration of concern or a \"Anzeige\" can be made before birth, but it's typically done by the parents or the expectant mother. This can be done anonymously or with the mother's name, usually at the local registry office (Standesamt) or the health department (Gesundheitsamt) of the city where the mother resides. The purpose of this declaration is to inform the authorities about the upcoming birth and to initiate the necessary procedures for the child's registration.",
+     "seconds": 33.01,
+     "prompt_tokens": 105,
+     "completion_tokens": 103,
+     "finish": "stop"
+    },
+    {
+     "n": 6,
+     "answer": "In Munich, Germany, the process of registering to rent rooms in schools, also known as \"Schulzimmermiete,\" typically takes around 2-4 weeks. However, this timeframe may vary depending on the school's availability and the complexity of the application process. It's best to contact the school directly to inquire about their specific registration process and timeline.",
+     "seconds": 24.71,
+     "prompt_tokens": 108,
+     "completion_tokens": 73,
+     "finish": "stop"
+    },
+    {
+     "n": 7,
+     "answer": "In Germany, minors (children under 16) typically require a parent or guardian's presence to collect their passport. However, if your child is 16 or older, they can collect their passport independently, but it's recommended to be present for the first collection. It's best to check with the German Federal Police (Bundespolizei) or the passport office (Passagieramt) in Munich for specific requirements and any necessary documentation.",
+     "seconds": 29.23,
+     "prompt_tokens": 106,
+     "completion_tokens": 92,
+     "finish": "stop"
+    },
+    {
+     "n": 8,
+     "answer": "If your car is no longer where you parked it, you should report it to the local police (Polizei) immediately. They will help you file a report and start an investigation. You can also contact the nearest Polizei station in Munich, such as the Polizeiinspektion 1 or Polizeiinspektion 2.",
+     "seconds": 24.57,
+     "prompt_tokens": 112,
+     "completion_tokens": 73,
+     "finish": "stop"
+    },
+    {
+     "n": 9,
+     "answer": "In Munich, you can join the apartment exchange (Wohnungsvermittlung) through the Munich Housing Office (Münchner Wohnungsbehörde) or a private agency. Typically, you can register for an apartment exchange program after you have a residence permit in Germany. The exact process and requirements may vary depending on the agency or office you choose to work with.",
+     "seconds": 24.28,
+     "prompt_tokens": 103,
+     "completion_tokens": 76,
+     "finish": "stop"
+    },
+    {
+     "n": 10,
+     "answer": "To apply for a housing allowance (Wohngeld) in Germany, you'll typically need to provide the following documents for your child: \n\n1. Birth certificate (Geburtsurkunde) or a copy of the child's passport.\n2. Proof of your child's relationship to you (e.g., a birth certificate or a court decision).\n3. Proof of your income and your child's income (if applicable).\n4. Proof of your housing costs (e.g., rent or mortgage).\n\nPlease note that the specific documents required may vary depending on your individual situation and the local authorities. It's best to check with the relevant authorities or a social services office (Sozialamt) in Munich for the most up-to-date information.",
+     "seconds": 48.84,
+     "prompt_tokens": 111,
+     "completion_tokens": 152,
+     "finish": "stop"
+    },
+    {
+     "n": 11,
+     "answer": "In Germany, the temporary restaurant permit is typically based on the Gaststättenrecht (Licensing Act for Restaurants and Bars), which is part of the Gewerbeordnung (Commercial Code).",
+     "seconds": 14.11,
+     "prompt_tokens": 105,
+     "completion_tokens": 41,
+     "finish": "stop"
+    },
+    {
+     "n": 12,
+     "answer": "In Germany, you can contact the \"Kinder- und Jugendberatungsstellen\" (Children and Youth Counseling Centers) or the \"Kinder- und Jugendpsychiatrische Beratungsstellen\" (Children and Youth Psychiatric Counseling Centers) for a free initial consultation. They can provide you with information and guidance on how to proceed. You can also contact the \"Kassenärztliche Vereinigung Bayerns\" (Bavarian Health Insurance Association) to inquire about their services and fees for a telephone consultation with a pediatrician or a specialist in child development.",
+     "seconds": 37.45,
+     "prompt_tokens": 112,
+     "completion_tokens": 118,
+     "finish": "stop"
+    },
+    {
+     "n": 13,
+     "answer": "In Germany, children typically start attending high school (Gymnasium) at the age of 10, after completing the primary education (Grundschule) at the age of 10.",
+     "seconds": 14.44,
+     "prompt_tokens": 106,
+     "completion_tokens": 41,
+     "finish": "stop"
+    },
+    {
+     "n": 14,
+     "answer": "If a parking ticket isn't printed, you should report the incident to the parking enforcement officer or the local parking authority in Munich. They will likely issue a new ticket with the correct details, and you may be able to dispute the fine if it's deemed unfair. In Munich, you can contact the 'Stadtwerke München' or the 'Polizei' for assistance.",
+     "seconds": 26.09,
+     "prompt_tokens": 111,
+     "completion_tokens": 78,
+     "finish": "stop"
+    },
+    {
+     "n": 15,
+     "answer": "In Germany, the admission of grocery stores is primarily based on the Gewerbeordnung (Commercial Code) and the Gewerbeabgabenordnung (Commercial Taxation Act). However, the specific regulations may vary depending on the federal state and local authorities. In Bavaria, where Munich is located, the admission of grocery stores is also influenced by the Bayerisches Gewerbevorschriftenblatt (Bavarian Commercial Regulations Gazette).",
+     "seconds": 29.06,
+     "prompt_tokens": 106,
+     "completion_tokens": 93,
+     "finish": "stop"
+    },
+    {
+     "n": 16,
+     "answer": "In Germany, a funeral without a commission is typically based on the \"Bestattungsgesetz\" (Burial Act) and the \"Verordnung über die Bestattung\" (Regulation on Burial). According to these laws, a funeral can be organized without a commission if the family or the deceased's estate chooses to do so. This usually requires the family to take care of all the necessary arrangements, such as contacting the cemetery, ordering a coffin, and organizing the funeral service.",
+     "seconds": 32.0,
+     "prompt_tokens": 107,
+     "completion_tokens": 102,
+     "finish": "stop"
+    },
+    {
+     "n": 17,
+     "answer": "In Germany, to switch from high school (Gymnasium or Realschule) to a business school (Fachhochschule or Wirtschafts- und Sozialakademie), your child typically needs to complete their Abitur (A-levels) or a comparable qualification. The specific requirements may vary depending on the institution and the chosen program. However, a good Abitur grade, usually a minimum of 2.0 or 2.5, is often required for admission to a business school.",
+     "seconds": 35.0,
+     "prompt_tokens": 113,
+     "completion_tokens": 108,
+     "finish": "stop"
+    },
+    {
+     "n": 18,
+     "answer": "I'm not aware of any specific information about the Department looking for holiday offers/family pass supervisors in Munich. However, you can check the official website of the City of Munich (Stadt München) or the relevant department's website for job openings and holiday projects. They might have information on seasonal or temporary positions for supervisors or guides for family-friendly activities and events.",
+     "seconds": 25.11,
+     "prompt_tokens": 113,
+     "completion_tokens": 74,
+     "finish": "stop"
+    },
+    {
+     "n": 19,
+     "answer": "In Germany, transporting explosives typically requires a permit from the local authorities, but it's more commonly referred to as a \"Beförderungsgenehmigung für Sprengstoffe\" or a \"Sprengstofftransportgenehmigung.\" You can obtain this permit from the local fire department or the relevant authorities in your state (Bundesland). The specific requirements and application process may vary depending on the type and quantity of explosives being transported.",
+     "seconds": 30.58,
+     "prompt_tokens": 108,
+     "completion_tokens": 95,
+     "finish": "stop"
+    },
+    {
+     "n": 20,
+     "answer": "When buying a taxi or car rental company in Munich, Germany, you should pay attention to the following: \n\n1. Licenses and permits: Ensure the company has the necessary licenses and permits from the local authorities, such as the Munich Transportation Authority (Stadtverwaltung München).\n2. Insurance and liability: Verify that the company has adequate insurance coverage, including liability insurance, to protect passengers and third parties in case of accidents.\n3. Vehicle maintenance and safety: Check that the vehicles are well-maintained, regularly inspected, and meet safety standards.\n4. Compliance with local regulations: Familiarize yourself with local regulations, such as those related to taxi fares, passenger rights, and environmental standards.\n5. Financial stability: Review the company's financial statements and creditworthiness to ensure it can operate sustainably.\n\nIt's recommended to consult with a lawyer or a business advisor to ensure you comply with all relevant laws and regulations.",
+     "seconds": 58.55,
+     "prompt_tokens": 113,
+     "completion_tokens": 189,
+     "finish": "stop"
+    }
+   ]
+  },
+  {
+   "label": "Gemma-2-9B-it",
+   "maker": "Google",
+   "repo": "bartowski/gemma-2-9b-it-GGUF",
+   "file": "gemma-2-9b-it-Q4_K_M.gguf",
+   "size_gb": 5.76,
+   "load_seconds": 24.0,
+   "answers": [
+    {
+     "n": 1,
+     "answer": "You can apply for a refund of overpaid dog tax contributions to the Munich tax office (Finanzamt).  You'll need to provide documentation of your overpayment and the relevant tax period.  The tax office will process your application and issue a refund if you are eligible.",
+     "seconds": 35.75,
+     "prompt_tokens": 81,
+     "completion_tokens": 59,
+     "finish": "stop"
+    },
+    {
+     "n": 2,
+     "answer": "The cost of a birth certificate correction in Munich varies depending on the type of change.  \n\nYou can find detailed information and fees on the website of the Munich Registry Office (Standesamt).",
+     "seconds": 28.89,
+     "prompt_tokens": 78,
+     "completion_tokens": 42,
+     "finish": "stop"
+    },
+    {
+     "n": 3,
+     "answer": "In Germany, a medicine is any substance or preparation intended for use in the diagnosis, treatment, cure, mitigation, or prevention of disease. This includes prescription drugs, over-the-counter medications, and herbal remedies.",
+     "seconds": 29.97,
+     "prompt_tokens": 74,
+     "completion_tokens": 47,
+     "finish": "stop"
+    },
+    {
+     "n": 4,
+     "answer": "The probation period for civil servants in the Bavarian civil service (BOS) is typically **six months**.",
+     "seconds": 21.54,
+     "prompt_tokens": 79,
+     "completion_tokens": 23,
+     "finish": "stop"
+    },
+    {
+     "n": 5,
+     "answer": "A \"declaration of concern\" is not a standard legal term in Germany.  \n\nIf you are concerned about a child's well-being before birth, you should contact the Jugendamt (child welfare office) in Munich. They can provide guidance and support.",
+     "seconds": 34.19,
+     "prompt_tokens": 78,
+     "completion_tokens": 56,
+     "finish": "stop"
+    },
+    {
+     "n": 6,
+     "answer": "Registering to rent rooms in schools in Munich is typically handled by the school itself, not a central authority.  Contact the specific school you're interested in for their application process and timeline.",
+     "seconds": 29.08,
+     "prompt_tokens": 81,
+     "completion_tokens": 42,
+     "finish": "stop"
+    },
+    {
+     "n": 7,
+     "answer": "No, a child under 16 years old needs a parent or legal guardian present to collect their passport in Munich.  You'll need to bring proof of your relationship to the child, such as a birth certificate.",
+     "seconds": 30.74,
+     "prompt_tokens": 79,
+     "completion_tokens": 48,
+     "finish": "stop"
+    },
+    {
+     "n": 8,
+     "answer": "If your car is missing, you should immediately file a police report with the Munich police.  Provide them with all relevant details about your car and where you last parked it.  You may also want to check with your car insurance company about coverage for theft.",
+     "seconds": 33.71,
+     "prompt_tokens": 85,
+     "completion_tokens": 55,
+     "finish": "stop"
+    },
+    {
+     "n": 9,
+     "answer": "There isn't a specific \"apartment exchange\" program in Munich.  \n\nTo find a new apartment, you can use online platforms like Immoscout24 or WG-Gesucht, or contact local real estate agencies.",
+     "seconds": 30.99,
+     "prompt_tokens": 76,
+     "completion_tokens": 49,
+     "finish": "stop"
+    },
+    {
+     "n": 10,
+     "answer": "To apply for housing allowance (Wohnen- und Heizkostenzuschuss) in Munich, you'll need your child's birth certificate, proof of income, and your lease agreement.  You can find more information and application forms on the city of Munich's website.",
+     "seconds": 36.48,
+     "prompt_tokens": 84,
+     "completion_tokens": 60,
+     "finish": "stop"
+    },
+    {
+     "n": 11,
+     "answer": "In Munich, temporary restaurant permits are typically based on the **Gaststättenordnung (Bavarian Gastronomy Ordinance)**.  You can find more specific details and requirements on the website of the **Stadt München's Department of Economics and Labor**.",
+     "seconds": 32.2,
+     "prompt_tokens": 78,
+     "completion_tokens": 51,
+     "finish": "stop"
+    },
+    {
+     "n": 12,
+     "answer": "Yes, you can request a telephone consultation with a developmental pediatrician or child psychologist in Munich.  \n\nContact your local health insurance provider or search online directories for specialists who offer initial phone consultations.",
+     "seconds": 28.69,
+     "prompt_tokens": 85,
+     "completion_tokens": 41,
+     "finish": "stop"
+    },
+    {
+     "n": 13,
+     "answer": "In Germany, children typically start high school (Gymnasium) at age 10 or 11, depending on their birthdate and the specific school.",
+     "seconds": 26.48,
+     "prompt_tokens": 79,
+     "completion_tokens": 35,
+     "finish": "stop"
+    },
+    {
+     "n": 14,
+     "answer": "If a parking enforcement officer (PSA) doesn't issue a parking ticket when you've parked illegally, you are still liable for the violation.  It's best to ensure you are parked legally to avoid any potential fines.",
+     "seconds": 32.09,
+     "prompt_tokens": 85,
+     "completion_tokens": 50,
+     "finish": "stop"
+    },
+    {
+     "n": 15,
+     "answer": "Grocery stores in Germany are regulated by the Trade Regulations Act (Gewerbeordnung).  \n\nThis law sets out requirements for licenses and permits, as well as rules about operating hours and location.",
+     "seconds": 28.04,
+     "prompt_tokens": 79,
+     "completion_tokens": 41,
+     "finish": "stop"
+    },
+    {
+     "n": 16,
+     "answer": "In Germany, you can legally arrange a funeral without a funeral director (commission) by handling all arrangements yourself.  This is allowed under the \"Bestattungsgesetz\" (Burial Law) and requires you to fulfill certain legal requirements, such as registering the death and choosing a burial or cremation method.",
+     "seconds": 37.09,
+     "prompt_tokens": 80,
+     "completion_tokens": 63,
+     "finish": "stop"
+    },
+    {
+     "n": 17,
+     "answer": "In Bavaria, your child needs at least a \"mittel\" (average) grade in their high school leaving certificate to apply to a business school.  Specific requirements may vary by school, so check individual websites.",
+     "seconds": 31.48,
+     "prompt_tokens": 86,
+     "completion_tokens": 45,
+     "finish": "stop"
+    },
+    {
+     "n": 18,
+     "answer": "The Department of Child and Youth Welfare in Munich likely offers holiday programs for children and families.  \n\nTo find specific information about holiday project offers and supervisor positions, you should visit the department's website or contact them directly.",
+     "seconds": 32.32,
+     "prompt_tokens": 86,
+     "completion_tokens": 48,
+     "finish": "stop"
+    },
+    {
+     "n": 19,
+     "answer": "Yes, you will need an explosives permit for the transport of explosives in Germany.  Contact the Bavarian State Office of Criminal Police (LKA Bayern) for information on application procedures, fees, and required documents.",
+     "seconds": 46.4,
+     "prompt_tokens": 81,
+     "completion_tokens": 45,
+     "finish": "stop"
+    },
+    {
+     "n": 20,
+     "answer": "When buying a taxi or car rental company in Munich, you'll need to research licensing requirements from the city and state, including vehicle specifications and driver qualifications.  Factor in operational costs like insurance, maintenance, and fuel, as well as potential competition and market demand.  Review the company's financial records and contracts thoroughly before making an offer.",
+     "seconds": 41.95,
+     "prompt_tokens": 86,
+     "completion_tokens": 73,
+     "finish": "stop"
+    }
+   ]
+  },
+  {
+   "label": "Mistral-7B-Instruct-v0.3",
+   "maker": "Mistral AI",
+   "repo": "bartowski/Mistral-7B-Instruct-v0.3-GGUF",
+   "file": "Mistral-7B-Instruct-v0.3-Q4_K_M.gguf",
+   "size_gb": 4.37,
+   "load_seconds": 24.0,
+   "answers": [
+    {
+     "n": 1,
+     "answer": "In Munich, Germany, if you have overpaid your dog tax, you can request a refund from the city's finance department. The process usually begins with submitting a written request along with proof of the overpayment. The city typically processes refunds within a few months, but the exact timeframe may vary. For specific details, I recommend contacting the city's finance department directly.",
+     "seconds": 34.12,
+     "prompt_tokens": 84,
+     "completion_tokens": 82,
+     "finish": "stop"
+    },
+    {
+     "n": 2,
+     "answer": "In Munich, Germany, the cost for correcting errors on a birth certificate can vary. As of my last update, the fee is approximately 30 euros. However, I recommend checking the latest information on the official city of Munich website or local authorities for the most accurate and up-to-date fee.",
+     "seconds": 20.67,
+     "prompt_tokens": 81,
+     "completion_tokens": 67,
+     "finish": "stop"
+    },
+    {
+     "n": 3,
+     "answer": "In Germany, a medicine is generally defined as any substance or preparation intended to be used in the diagnosis, cure, mitigation, treatment, or prevention of disease in humans or animals. This includes pharmaceuticals, vitamins, and other substances used for therapeutic purposes.",
+     "seconds": 18.48,
+     "prompt_tokens": 77,
+     "completion_tokens": 59,
+     "finish": "stop"
+    },
+    {
+     "n": 4,
+     "answer": "The probation period at the BOS (Berufsakademie Bayern) in Munich lasts for 2 years for most programs. However, it's essential to check the specific program details as some may have different durations.",
+     "seconds": 17.22,
+     "prompt_tokens": 84,
+     "completion_tokens": 52,
+     "finish": "stop"
+    },
+    {
+     "n": 5,
+     "answer": "In Germany, a declaration of concern (Anmeldeantrag) for a child can be made before birth, but it's typically done after the birth certificate is issued. The process is initiated at the local citizens' office (Bürgerbüro) or registration office (Einwohnermeldebehörde) in Munich. You will need the child's birth certificate and identification documents for both parents. The exact process and required documents may vary, so it's best to contact the local authorities for specific information.",
+     "seconds": 32.91,
+     "prompt_tokens": 81,
+     "completion_tokens": 112,
+     "finish": "stop"
+    },
+    {
+     "n": 6,
+     "answer": "In Munich, Germany, the process to register for renting school rooms can vary depending on the specific school and availability. Generally, it can take several weeks to a few months to complete the registration process. It's recommended to contact the school directly for specific information and to inquire about any required documents or deadlines.",
+     "seconds": 22.66,
+     "prompt_tokens": 84,
+     "completion_tokens": 68,
+     "finish": "stop"
+    },
+    {
+     "n": 7,
+     "answer": "In Germany, minors (under 18 years old) are generally not allowed to pick up their passports without parental consent. However, some passport offices may have exceptions for older minors or in specific circumstances. It's best to contact the local passport office in Munich for their specific policies and requirements.",
+     "seconds": 21.23,
+     "prompt_tokens": 83,
+     "completion_tokens": 68,
+     "finish": "stop"
+    },
+    {
+     "n": 8,
+     "answer": "If your car is missing, you should first report it to the local police station. In Munich, Germany, you can do this at the \"Polizei-Zentralamt\" or your local precinct. After reporting, consider contacting your car insurance company to inform them about the situation. Additionally, you may want to check with local parking authorities to ensure it wasn't towed due to illegal parking.",
+     "seconds": 26.75,
+     "prompt_tokens": 88,
+     "completion_tokens": 87,
+     "finish": "stop"
+    },
+    {
+     "n": 9,
+     "answer": "In Munich, Germany, the apartment exchange (Wohnungstausch) can be done throughout the year, but it's important to note that landlords may have specific lease terms. If you're a tenant, you'll typically need to give notice to your current landlord according to the German Residential Leasing Act (Wohngesetz), which is usually 3 months. For more detailed information, I recommend consulting a local real estate expert or legal advisor.",
+     "seconds": 30.07,
+     "prompt_tokens": 79,
+     "completion_tokens": 103,
+     "finish": "stop"
+    },
+    {
+     "n": 10,
+     "answer": "In Munich, Germany, to apply for a housing allowance (Wohngeld) for your child, you typically need the following documents:\n\n1. Proof of income (e.g., employment contracts, tax assessments, or unemployment benefits)\n2. Proof of residence (e.g., rental agreement or utility bills)\n3. Proof of family status (e.g., birth certificate of the child)\n4. Proof of expenses for housing (e.g., rental receipts or mortgage statements)\n\nPlease check the official website of the city of Munich or contact the local housing allowance office for the most up-to-date information and specific requirements.",
+     "seconds": 43.74,
+     "prompt_tokens": 88,
+     "completion_tokens": 148,
+     "finish": "stop"
+    },
+    {
+     "n": 11,
+     "answer": "The temporary restaurant permit in Munich, Germany is based on the German Food and Commodities Code (Lebensmittelgesetzbuch - LMG) and the Bavarian Food Hygiene Ordinance (Bayrisches Lebensmittelhygieneverordnung - BLHV). The specific regulation for temporary food establishments can be found in the Temporary Food Stands Ordinance (Verordnung über die Verkehrsmarktstände und Verkaufsstände auf Verkehrsmarkten - VerkehrsmarktständeV).",
+     "seconds": 35.69,
+     "prompt_tokens": 81,
+     "completion_tokens": 121,
+     "finish": "stop"
+    },
+    {
+     "n": 12,
+     "answer": "Yes, you can receive a telephone consultation in advance for a child with a developmental impairment. In Munich, Germany, there are various organizations and specialists who offer such services. For example, the Munich Child and Adolescent Psychiatry and Psychotherapy Clinic (Kinderschafts- und Jugendpsychiatrie und Psychotherapie München) provides consultations. However, it's best to contact them directly for specific appointment details and requirements.",
+     "seconds": 33.0,
+     "prompt_tokens": 92,
+     "completion_tokens": 98,
+     "finish": "stop"
+    },
+    {
+     "n": 13,
+     "answer": "In Germany, children can start attending high school (Gymnasium) typically at the age of 10 or 11, after completing the fourth grade of primary school (Grundschule). However, the exact age may vary slightly depending on the state (Bundesland). It's best to check with your local education authority for specific details.",
+     "seconds": 23.4,
+     "prompt_tokens": 82,
+     "completion_tokens": 76,
+     "finish": "stop"
+    },
+    {
+     "n": 14,
+     "answer": "If a parking ticket isn't printed by a Parking Enforcement (PSA) in Munich, Germany, you don't need to worry immediately. However, it's essential to note the details of the incident, such as the date, time, location, and vehicle details. If you receive a parking fine later, you can use this information to contest it if necessary. If no fine arrives within a few weeks, it's likely that no penalty will be imposed. For more specific information, you can contact the city of Munich's parking services or visit their official website.",
+     "seconds": 38.06,
+     "prompt_tokens": 89,
+     "completion_tokens": 124,
+     "finish": "stop"
+    },
+    {
+     "n": 15,
+     "answer": "The admission of grocery stores in Munich, Germany is primarily based on the German Retail Trade Act (Gewerbeordnung) and the Bavarian Retail Trade Act (BayenGewO). These laws regulate the establishment, operation, and zoning of retail businesses, including grocery stores.",
+     "seconds": 20.57,
+     "prompt_tokens": 82,
+     "completion_tokens": 65,
+     "finish": "stop"
+    },
+    {
+     "n": 16,
+     "answer": "In Germany, a funeral without a funeral director (Einzelbestattung) is legal and regulated by the German Burial and Cremation Act (Bestattungsordnung). However, certain legal requirements must be met, such as obtaining the necessary permits, informing the local authorities, and ensuring the proper handling of the deceased. It's recommended to consult with a local funeral service or legal advisor for specific details and requirements.",
+     "seconds": 29.06,
+     "prompt_tokens": 83,
+     "completion_tokens": 94,
+     "finish": "stop"
+    },
+    {
+     "n": 17,
+     "answer": "In Munich, Germany, to apply for a vocational school (Berufsschule) in the business sector, students typically need a good intermediate school-leaving certificate (Mittlere Reife) or a higher school-leaving certificate (Abitur). The specific requirements may vary depending on the specific business school and the program. It's best to check the requirements on the official websites of the schools you are interested in.",
+     "seconds": 28.11,
+     "prompt_tokens": 89,
+     "completion_tokens": 93,
+     "finish": "stop"
+    },
+    {
+     "n": 18,
+     "answer": "In Munich, Germany, the Department of Education and Youth (Jugendhilfe München) often seeks holiday project supervisors for various programs during school holidays. These may include family passes, youth work, and leisure activities. You can find current job openings on their official website or local job boards. It's best to check their website regularly for updates.",
+     "seconds": 24.34,
+     "prompt_tokens": 91,
+     "completion_tokens": 78,
+     "finish": "stop"
+    },
+    {
+     "n": 19,
+     "answer": "Yes, transporting explosives requires a special permit. In Germany, this is issued by the Federal Office of Economics and Export Control (BAFA). The application process involves providing detailed information about the explosives, the transport route, and the carrier. It's recommended to consult with a professional for assistance with the application process.",
+     "seconds": 21.35,
+     "prompt_tokens": 86,
+     "completion_tokens": 69,
+     "finish": "stop"
+    },
+    {
+     "n": 20,
+     "answer": "When buying a taxi or car rental company in Munich, Germany, you should consider the following:\n\n1. Legal requirements: Obtain a license from the Bayerisches Landesamt für Verkehr (BLV) for taxi operations and a permit from the Kraftfahrt-Bundesamt (KBA) for the vehicles.\n\n2. Financial aspects: Check the financial health of the company, including its assets, liabilities, and revenue streams.\n\n3. Compliance with regulations: Ensure that the company complies with all relevant laws, such as data protection, tax, and labor regulations.\n\n4. Insurance: Make sure that the company has adequate insurance coverage for its vehicles and operations.\n\n5. Age requirements: The driver must be at least 18 years old for a car rental company and 21 years old for a taxi company.\n\n6. Fees and deadlines: Be aware of the fees associated with obtaining licenses and permits, as well as any ongoing costs such as taxes, insurance, and maintenance.\n\n7. Due diligence: Conduct thorough due diligence on the company, including a review of its financial statements, contracts, and legal documents.\n\n8. Consult a lawyer: It is advisable to consult a lawyer experienced in business transactions to help navigate the process and ensure compliance with all relevant laws and regulations.",
+     "seconds": 84.39,
+     "prompt_tokens": 89,
+     "completion_tokens": 292,
+     "finish": "stop"
+    }
+   ]
+  },
+  {
+   "label": "Qwen2.5-7B-Instruct",
+   "maker": "Alibaba",
+   "repo": "bartowski/Qwen2.5-7B-Instruct-GGUF",
+   "file": "Qwen2.5-7B-Instruct-Q4_K_M.gguf",
+   "size_gb": 4.68,
+   "load_seconds": 18.0,
+   "answers": [
+    {
+     "n": 1,
+     "answer": "In Germany, if you overpaid your dog tax, you can typically get a refund by contacting the local tax office (Finanzamt) where you paid the tax. You'll need to provide proof of the overpayment, such as a tax receipt or bank statement showing the excess payment. Deadlines for refunds vary, but it's best to submit your request within one year of the overpayment to ensure a timely processing.",
+     "seconds": 35.77,
+     "prompt_tokens": 86,
+     "completion_tokens": 86,
+     "finish": "stop"
+    },
+    {
+     "n": 2,
+     "answer": "In Munich, Germany, correcting a birth certificate typically involves a fee. As of 2023, the fee is around 65 euros, but it's always a good idea to check with the local registry office (Gemeindeamt) for the most current fee, as it can change.",
+     "seconds": 20.13,
+     "prompt_tokens": 83,
+     "completion_tokens": 63,
+     "finish": "stop"
+    },
+    {
+     "n": 3,
+     "answer": "In Germany, a medicine is defined as a substance or preparation intended for the prevention, diagnosis, or treatment of diseases. According to the German Medicines Act (Arzneimittelgesetz, AMG), medicines must be approved by the Federal Institute for Drugs and Medical Devices (Bundesinstitut für Arzneimittel und Medizinprodukte, BfArM) and can only be marketed and sold if they meet specific quality and safety standards.",
+     "seconds": 29.2,
+     "prompt_tokens": 79,
+     "completion_tokens": 97,
+     "finish": "stop"
+    },
+    {
+     "n": 4,
+     "answer": "The probation period at the Bavarian State Office (BOS) typically lasts six months. During this time, your performance will be evaluated to determine if you meet the requirements for permanent employment.",
+     "seconds": 14.29,
+     "prompt_tokens": 85,
+     "completion_tokens": 39,
+     "finish": "stop"
+    },
+    {
+     "n": 5,
+     "answer": "In Germany, a declaration of concern (Sorglosigkeitserklärung) is typically not possible before birth. This legal declaration is usually made by parents after the child's birth to indicate they are willing to take on parental responsibilities. If you have specific concerns before birth, it might be helpful to consult a lawyer or a family counselor for advice tailored to your situation.",
+     "seconds": 33.06,
+     "prompt_tokens": 83,
+     "completion_tokens": 75,
+     "finish": "stop"
+    },
+    {
+     "n": 6,
+     "answer": "The process of registering to rent rooms in schools in Munich can take several weeks. You typically need to submit an application, provide proof of identity and residency, and possibly a lease agreement. It's advisable to start the process at least 4-6 weeks before you plan to move in to ensure a smooth registration.",
+     "seconds": 21.82,
+     "prompt_tokens": 86,
+     "completion_tokens": 64,
+     "finish": "stop"
+    },
+    {
+     "n": 7,
+     "answer": "In Germany, children can pick up their passports without a parent's escort, but they must be at least 14 years old. If your child is younger, both parents or legal guardians must accompany them to the passport office.",
+     "seconds": 15.77,
+     "prompt_tokens": 84,
+     "completion_tokens": 47,
+     "finish": "stop"
+    },
+    {
+     "n": 8,
+     "answer": "If you can't find your car after parking, check nearby lots or garages, and consider using a parking app or asking local valet services if they have seen your vehicle. If it's stolen, report it to the police immediately and contact your insurance company to start the claim process.",
+     "seconds": 20.09,
+     "prompt_tokens": 90,
+     "completion_tokens": 59,
+     "finish": "stop"
+    },
+    {
+     "n": 9,
+     "answer": "To join the apartment exchange in Munich, you typically need to be a member of a recognized apartment exchange organization, such as WHT (Wohnungs-Tausch-Verband). Membership usually requires an application and annual fees. You can join at any time, but it's advisable to check the specific deadlines and requirements of the organization you choose.",
+     "seconds": 22.2,
+     "prompt_tokens": 81,
+     "completion_tokens": 71,
+     "finish": "stop"
+    },
+    {
+     "n": 10,
+     "answer": "To apply for a housing allowance for your child in Munich, Germany, you typically need to provide documents such as proof of residence, identification of the child (birth certificate), proof of income or financial situation, and possibly a tenancy agreement. It's best to check with the local welfare office (Sozialamt) for a comprehensive list of required documents and any specific deadlines.",
+     "seconds": 24.5,
+     "prompt_tokens": 89,
+     "completion_tokens": 76,
+     "finish": "stop"
+    },
+    {
+     "n": 11,
+     "answer": "The temporary restaurant permit in Munich is based on the Bavarian Building Code (Bayerisches Bauordnungsgesetz, BaBuG), which regulates the construction and operation of temporary buildings, including temporary restaurants. Additionally, it must comply with the General Administrative Law (Allgemeines Verwaltungsrecht, AVwG) and other relevant local regulations.",
+     "seconds": 23.35,
+     "prompt_tokens": 83,
+     "completion_tokens": 74,
+     "finish": "stop"
+    },
+    {
+     "n": 12,
+     "answer": "Yes, you can arrange a telephone consultation with a pediatrician or a developmental psychologist in Munich. They can provide initial advice and guidance over the phone before any in-person visits. For developmental impairments, it's often recommended to contact your local health office or pediatrician's office to schedule this consultation, as they can also provide information on available services and support programs.",
+     "seconds": 24.31,
+     "prompt_tokens": 90,
+     "completion_tokens": 74,
+     "finish": "stop"
+    },
+    {
+     "n": 13,
+     "answer": "In Munich, Germany, children can typically start high school (Gymnasium) at the age of 15, after completing their Hauptschule or Realschule, or at 16 if they have completed the intermediate exam (Mittlere Reife) at a Realschule.",
+     "seconds": 22.47,
+     "prompt_tokens": 84,
+     "completion_tokens": 67,
+     "finish": "stop"
+    },
+    {
+     "n": 14,
+     "answer": "If a parking ticket machine (PSA) doesn't print a ticket, you should immediately notify the local parking authority or traffic police. They can provide a manual ticket or a receipt to avoid any fines. Keep your receipt or proof of communication with the authorities to show you attempted to resolve the issue.",
+     "seconds": 22.43,
+     "prompt_tokens": 89,
+     "completion_tokens": 61,
+     "finish": "stop"
+    },
+    {
+     "n": 15,
+     "answer": "The admission of grocery stores in Munich, Germany, is primarily governed by the German Commercial Code (Handelsgesetzbuch, HGB) and the Bavarian Commercial Code (BayrhSG). Additionally, local zoning laws and building regulations may also apply, so it's important to check with the Munich municipal authorities for specific requirements and permits.",
+     "seconds": 21.79,
+     "prompt_tokens": 84,
+     "completion_tokens": 71,
+     "finish": "stop"
+    },
+    {
+     "n": 16,
+     "answer": "In Germany, a funeral can be organized without a funeral director if the deceased's will or a prior agreement specifies this. The responsible person (usually a family member) must then handle all necessary administrative tasks, including obtaining a death certificate and registering the death with the local registrar. No commission is required, but you may need to contact the municipal office or a notary for assistance with these tasks.",
+     "seconds": 24.56,
+     "prompt_tokens": 85,
+     "completion_tokens": 80,
+     "finish": "stop"
+    },
+    {
+     "n": 17,
+     "answer": "To switch from high school to business school in Munich, Germany, your child typically needs strong grades, usually a minimum of 2.5 on the German grading scale (which is equivalent to an average of at least 70-75% in most schools). However, specific requirements can vary, so it's best to check with the business school directly for their exact criteria.",
+     "seconds": 24.5,
+     "prompt_tokens": 91,
+     "completion_tokens": 78,
+     "finish": "stop"
+    },
+    {
+     "n": 18,
+     "answer": "In Munich, the Department of Youth and Family (Jugend- und Familienamt) occasionally looks for holiday project supervisors to oversee family passes and various activities. You can check their official website or contact them directly for the latest openings and requirements. Typically, they need supervisors who are at least 18 years old and have relevant experience in working with children and families.",
+     "seconds": 25.18,
+     "prompt_tokens": 91,
+     "completion_tokens": 76,
+     "finish": "stop"
+    },
+    {
+     "n": 19,
+     "answer": "Yes, you need an explosives permit for the transport of explosives in Munich, Germany. You must apply to the local police authority (Ordnungspolizeidienst) and provide them with the necessary documentation, including a risk assessment and a transport plan. Ensure you comply with the German Explosives Act (Sprengstoffgesetz) and follow all applicable regulations and deadlines.",
+     "seconds": 24.6,
+     "prompt_tokens": 86,
+     "completion_tokens": 79,
+     "finish": "stop"
+    },
+    {
+     "n": 20,
+     "answer": "When buying a taxi or car rental company in Munich, Germany, ensure you review the company's financial health, compliance with local regulations, and the validity of all licenses and permits. Check for any outstanding debts or legal issues, and verify that all necessary insurance policies are in place. Additionally, consider the company’s customer service, fleet condition, and technology infrastructure to ensure a smooth transition.",
+     "seconds": 24.75,
+     "prompt_tokens": 91,
+     "completion_tokens": 78,
+     "finish": "stop"
+    }
+   ]
+  },
+  {
+   "label": "Phi-4-mini-instruct",
+   "maker": "Microsoft",
+   "repo": "bartowski/microsoft_Phi-4-mini-instruct-GGUF",
+   "file": "microsoft_Phi-4-mini-instruct-Q4_K_M.gguf",
+   "size_gb": 2.49,
+   "load_seconds": 12.0,
+   "answers": [
+    {
+     "n": 1,
+     "answer": "In Germany, there is no specific \"dog tax\" for pet owners. However, if you are referring to a situation where you have paid more than necessary for pet-related taxes or fees, you should contact your local municipal office (Gemeindeverwaltung) in Munich. They can guide you on how to request a refund or correction. Be prepared to provide documentation of your payments and any relevant correspondence. There is no fixed deadline, but it is advisable to act as soon as possible.",
+     "seconds": 23.34,
+     "prompt_tokens": 77,
+     "completion_tokens": 99,
+     "finish": "stop"
+    },
+    {
+     "n": 2,
+     "answer": "In Germany, correcting a birth certificate typically costs around €20 to €30. You will need to submit a certified copy of the birth certificate and a certified copy of the document that proves the correction (e.g., marriage certificate). The exact cost and procedure may vary slightly depending on the local Standesamt (civil registry office) in Munich.",
+     "seconds": 12.68,
+     "prompt_tokens": 74,
+     "completion_tokens": 70,
+     "finish": "stop"
+    },
+    {
+     "n": 3,
+     "answer": "In Germany, a medicine is defined as a substance that is intended for use in the diagnosis, prevention, treatment, or alleviation of disease in humans or animals. It must be approved by the Federal Institute for Drugs and Medical Devices (BfArM) and registered in the Central Register of Medicinal Products (CPMP).",
+     "seconds": 12.05,
+     "prompt_tokens": 70,
+     "completion_tokens": 67,
+     "finish": "stop"
+    },
+    {
+     "n": 4,
+     "answer": "The probation period at the Bundesamt für Sicherheit in der Informationstechnik (BIS) in Germany typically lasts for 6 months. However, it's always best to check the latest regulations or contact the BIS directly for the most accurate and up-to-date information.",
+     "seconds": 9.82,
+     "prompt_tokens": 75,
+     "completion_tokens": 53,
+     "finish": "stop"
+    },
+    {
+     "n": 5,
+     "answer": "A declaration of concern regarding prenatal health typically occurs after birth. However, concerns can be addressed through prenatal care and consultations with healthcare professionals before birth. It's essential to communicate with your obstetrician or midwife for any specific worries or questions you may have during pregnancy.",
+     "seconds": 9.91,
+     "prompt_tokens": 74,
+     "completion_tokens": 54,
+     "finish": "stop"
+    },
+    {
+     "n": 6,
+     "answer": "In Germany, the process of renting rooms in schools (Schülerbeherbergung) typically takes a few weeks. You need to apply through the school's administration, provide necessary documents (ID, rental agreement, etc.), and pay the required fees. The exact duration can vary depending on the school's specific procedures.",
+     "seconds": 11.34,
+     "prompt_tokens": 77,
+     "completion_tokens": 63,
+     "finish": "stop"
+    },
+    {
+     "n": 7,
+     "answer": "In Germany, children under 18 cannot travel internationally without an adult escort. If your child needs to pick up his passport, you must accompany him. However, if you need to retrieve your child's passport for domestic purposes, you can do so without an adult escort.",
+     "seconds": 9.94,
+     "prompt_tokens": 75,
+     "completion_tokens": 54,
+     "finish": "stop"
+    },
+    {
+     "n": 8,
+     "answer": "First, check if your car is locked or unlocked. If it's locked, try to retrieve it yourself. If it's unlocked, contact your insurance company to report the theft. You may need to file a police report and provide your vehicle's details. Keep your insurance company's contact information handy for future reference.",
+     "seconds": 11.75,
+     "prompt_tokens": 81,
+     "completion_tokens": 61,
+     "finish": "stop"
+    },
+    {
+     "n": 9,
+     "answer": "The exact date for joining an apartment exchange in Munich depends on the specific program or organization you're referring to. Generally, you should check their official website or contact them directly for the most accurate information. They may require you to sign up by a certain deadline, and you might need to submit an application or provide necessary documents. Fees may also apply.",
+     "seconds": 12.88,
+     "prompt_tokens": 72,
+     "completion_tokens": 70,
+     "finish": "stop"
+    },
+    {
+     "n": 10,
+     "answer": "In Germany, to apply for a housing allowance (Mietzuschuss) for your child, you typically need to provide documents proving your income, your child's birth certificate, and your residence in Germany. The exact documents may vary depending on your local municipality's requirements. It's advisable to contact your local housing office (Wohngemeinschaften) for specific guidance.",
+     "seconds": 13.83,
+     "prompt_tokens": 80,
+     "completion_tokens": 75,
+     "finish": "stop"
+    },
+    {
+     "n": 11,
+     "answer": "In Germany, the temporary restaurant permit is based on the \"Gaststättenverordnung\" (Restaurant Ordinance), which is part of the German Trade Regulation Act (Gewerbeordnung). The permit is issued under the \"Gaststätten-Gesetz\" (Restaurant Law) and requires adherence to specific regulations regarding hygiene, safety, and operation.",
+     "seconds": 12.73,
+     "prompt_tokens": 74,
+     "completion_tokens": 69,
+     "finish": "stop"
+    },
+    {
+     "n": 12,
+     "answer": "In Germany, you can request a telephone consultation for your child with a developmental impairment. However, the availability of such consultations depends on the specific healthcare provider or institution. It's advisable to contact your local pediatrician or a specialized children's clinic directly to inquire about the possibility of a telephone consultation and the associated fees. There are no specific laws mandating telephone consultations for developmental impairments, but many healthcare providers offer them as part of their services.",
+     "seconds": 16.05,
+     "prompt_tokens": 81,
+     "completion_tokens": 88,
+     "finish": "stop"
+    },
+    {
+     "n": 13,
+     "answer": "In Germany, children can start attending high school (Gymnasium) at the age of 10 or 11, depending on their individual school entry age. This is usually determined by their performance in primary school (Grundschule) and their readiness for the curriculum.",
+     "seconds": 9.85,
+     "prompt_tokens": 75,
+     "completion_tokens": 53,
+     "finish": "stop"
+    },
+    {
+     "n": 14,
+     "answer": "If a Parking Service Administration (PSA) doesn't print a parking ticket, you should contact the PSA office directly to report the issue. Provide them with your vehicle details and the time of the incident. They may issue a new ticket or provide a written confirmation of the missed ticket. There are no specific fees for this situation, but you should do this promptly to avoid any potential fines for the missed ticket.",
+     "seconds": 14.95,
+     "prompt_tokens": 79,
+     "completion_tokens": 82,
+     "finish": "stop"
+    },
+    {
+     "n": 15,
+     "answer": "In Germany, the admission of grocery stores is primarily governed by the German Trade Regulation Act (Gewerbeordnung) and local municipal regulations. The specific requirements for opening a grocery store can vary depending on the municipality, but generally, you need to obtain a trade license and comply with zoning laws. Fees and deadlines for obtaining the necessary permits can differ by location. It's advisable to contact your local municipal office for detailed information.",
+     "seconds": 15.2,
+     "prompt_tokens": 75,
+     "completion_tokens": 85,
+     "finish": "stop"
+    },
+    {
+     "n": 16,
+     "answer": "In Germany, a funeral without a commission is legally permissible if the deceased had no heirs or if the heirs decide not to appoint a funeral director. However, it's recommended to consult with local authorities or a legal advisor to ensure compliance with local regulations and to handle the necessary paperwork.",
+     "seconds": 10.04,
+     "prompt_tokens": 76,
+     "completion_tokens": 56,
+     "finish": "stop"
+    },
+    {
+     "n": 17,
+     "answer": "In Germany, there is no formal grade requirement to switch from high school to a business school. However, your child should have a good academic record, especially in subjects relevant to business studies. It's advisable to consult with the prospective business school for specific admission requirements and deadlines.",
+     "seconds": 10.41,
+     "prompt_tokens": 82,
+     "completion_tokens": 55,
+     "finish": "stop"
+    },
+    {
+     "n": 18,
+     "answer": "I don't have access to specific departmental information. However, many organizations offer holiday projects or family pass opportunities for supervisors and employees. You can check with your HR department or your company's internal job postings for available opportunities.",
+     "seconds": 8.36,
+     "prompt_tokens": 81,
+     "completion_tokens": 43,
+     "finish": "stop"
+    },
+    {
+     "n": 19,
+     "answer": "In Germany, transporting explosives requires a special permit from the local authorities. You must apply for an explosives permit through the local police department (Polizei). The process involves submitting an application, paying the necessary fees, and providing detailed information about the explosives, their purpose, and the transport route. It's essential to comply with all safety regulations and legal requirements to avoid any legal issues.",
+     "seconds": 13.68,
+     "prompt_tokens": 77,
+     "completion_tokens": 76,
+     "finish": "stop"
+    },
+    {
+     "n": 20,
+     "answer": "When buying a taxi or car rental company in Munich, consider the following:\n\n1. Market Research: Understand the demand for taxi and car rental services in Munich and surrounding areas.\n2. Legal Requirements: Familiarize yourself with German laws and regulations for taxi and car rental businesses, including licenses and permits.\n3. Financial Health: Assess the financial stability of the company, including revenue, expenses, and profitability.\n4. Competition: Analyze the competition in the market to identify your company's unique selling points.\n5. Location: Choose a strategic location for your business that is easily accessible and visible to potential customers.\n6. Insurance: Ensure you have adequate insurance coverage for your vehicles and business operations.\n7. Staff: Hire experienced and reliable drivers and staff members.\n8. Marketing: Develop a marketing strategy to attract customers and promote your services.\n9. Fees and Deadlines: Be aware of any fees associated with purchasing the company, such as taxes and transfer costs, and adhere to any deadlines for completing the transaction.",
+     "seconds": 36.32,
+     "prompt_tokens": 82,
+     "completion_tokens": 202,
+     "finish": "stop"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1 @@
+{"id": "deepand/amts-live-demo", "title": "amts live demo", "code_file": "amts_live_demo.ipynb", "language": "python", "kernel_type": "notebook", "is_private": true, "enable_gpu": true, "enable_internet": true, "dataset_sources": ["deepand/amts-nlp-data"], "competition_sources": [], "kernel_sources": ["deepand/amts-s7-retrieval-c"]}

@@ -1,0 +1,80 @@
+[
+ {
+  "tag": "ft_de_mt_syn",
+  "parts": [
+   "de",
+   "mt",
+   "syn"
+  ],
+  "hard_negative": true,
+  "lora": false,
+  "pairs": 4766,
+  "epochs": 1,
+  "seconds": 2600.5,
+  "loss_first": 0.4128171443939209,
+  "loss_last": 0.11160558462142944,
+  "loss_finite": true,
+  "weights_changed": true,
+  "peak_GiB": 10.3,
+  "dev_mt_nDCG": 0.8617290309573012,
+  "dev_de_nDCG": 0.94055340183263,
+  "day1_criteria_met": true
+ },
+ {
+  "tag": "ft_de",
+  "parts": [
+   "de"
+  ],
+  "hard_negative": true,
+  "lora": false,
+  "pairs": 1587,
+  "epochs": 1,
+  "seconds": 871.2,
+  "loss_first": 0.31390392780303955,
+  "loss_last": 0.21696553230285645,
+  "loss_finite": true,
+  "weights_changed": true,
+  "peak_GiB": 10.32,
+  "dev_mt_nDCG": 0.8738831825616998,
+  "dev_de_nDCG": 0.927128605892364
+ },
+ {
+  "tag": "ft_de_mt",
+  "parts": [
+   "de",
+   "mt"
+  ],
+  "hard_negative": true,
+  "lora": false,
+  "pairs": 3174,
+  "epochs": 1,
+  "seconds": 1741.9,
+  "loss_first": 0.3776663064956665,
+  "loss_last": 0.014780423045158387,
+  "loss_finite": true,
+  "weights_changed": true,
+  "peak_GiB": 10.3,
+  "dev_mt_nDCG": 0.9066833776154639,
+  "dev_de_nDCG": 0.9157830035150586
+ },
+ {
+  "tag": "ft_de_mt_syn_nohn",
+  "parts": [
+   "de",
+   "mt",
+   "syn"
+  ],
+  "hard_negative": false,
+  "lora": false,
+  "pairs": 4766,
+  "epochs": 1,
+  "seconds": 1539.1,
+  "loss_first": 0.23627264499664308,
+  "loss_last": 0.10189727544784546,
+  "loss_finite": true,
+  "weights_changed": true,
+  "peak_GiB": 10.32,
+  "dev_mt_nDCG": 0.8636752080174933,
+  "dev_de_nDCG": 0.9297897884193628
+ }
+]

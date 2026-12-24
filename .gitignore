@@ -1,0 +1,25 @@
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Secrets and local settings (never commit)
+.env
+*.env
+kaggle.json
+
+# Not redistributable: crawled City of Munich page text (reuse needs the City's consent).
+# Regenerate locally with code/data_building/ (see README, "Running the notebooks").
+data/data/s2026/corpus.jsonl
+results/s8/scored_s8.csv
+data/raw/
+data/processed/
+
+# Generated indexes and model weights
+code/app/index/
+models/
+*.npy
+*.safetensors
+*.bin

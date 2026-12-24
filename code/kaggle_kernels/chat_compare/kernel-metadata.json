@@ -1,0 +1,3 @@
+{"id": "deepand/amts-chat-compare", "title": "amts chat compare", "code_file": "chat_compare.py", "language": "python",
+ "kernel_type": "script", "is_private": true, "enable_gpu": false, "enable_internet": true,
+ "dataset_sources": [], "competition_sources": [], "kernel_sources": []}
