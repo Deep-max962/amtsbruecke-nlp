@@ -14,6 +14,8 @@ kaggle.json
 # Regenerate locally with code/data_building/ (see README, "Running the notebooks").
 data/data/s2026/corpus.jsonl
 results/s8/scored_s8.csv
+# Recorded demo answers quote City pages; redistribution permission not established
+results/live_demo/live_results.json
 data/raw/
 data/processed/
 

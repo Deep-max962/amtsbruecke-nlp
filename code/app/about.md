@@ -22,6 +22,6 @@ The 886 distinct service pages and 828 PDF forms of the City of Munich's service
 
 ### Who made it
 
-Nicolas Bonilla Vargas, Pavithra Koonapalli and Deepa Narayanaswamy, NLP course, SRH University Munich, December 2026.
+A university team project with three members, NLP course, SRH University Munich, December 2026.
 Open models: Qwen3-Embedding-0.6B, Qwen3-Reranker-0.6B, Qwen3-1.7B (Apache 2.0), OPUS-MT en-de (CC BY 4.0).
 Page content © Landeshauptstadt München, used for non-commercial course research. This site is not affiliated with the City of Munich.

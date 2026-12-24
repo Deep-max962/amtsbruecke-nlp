@@ -159,7 +159,7 @@ The other parts of the system, such as the question sets, the data collection, f
 | `code/data_building/` | Scripts that crawled the official pages and built the data package |
 | `code/website_tools/` | Scripts behind the figures on the project website |
 | `data/` | The data package (questions, relevance labels, MIT-licensed passages) and `nlp_eval.py`: loading, BM25, TF-IDF, dense search, fusion, metrics and paired bootstrap. See `data/NOTICE.md`. |
-| `results/` | The stage outputs that the notebook reads (CSV/JSON) |
+| `results/` | The stage outputs that the notebook reads (CSV/JSON); two files that quote City page text are left out (see below) |
 | `media/` | The explainer video |
 
 ### The notebooks
@@ -183,7 +183,7 @@ There are two notebooks in the project; nothing else was left out.
 
 My parts of the work are sections 2, 3 and 6 and their stage scripts (`s1`, `s2`, `s6`).
 
-**`code/kaggle_kernels/live/amts_live_demo.ipynb`**: the live-demo run of the app on a Kaggle T4 GPU (recorded 13 December 2026; results in `results/live_demo/`). It needs a GPU, the models and the search index.
+**`code/kaggle_kernels/live/amts_live_demo.ipynb`**: the live-demo run of the app on a Kaggle T4 GPU (recorded 13 December 2026). It needs a GPU, the models and the search index. Its recorded answers (`results/live_demo/live_results.json`) are not published, because they quote City page text.
 
 ## Running the notebooks
 
@@ -192,6 +192,8 @@ My parts of the work are sections 2, 3 and 6 and their stage scripts (`s1`, `s2`
 ```bash
 pip install pandas numpy scikit-learn matplotlib snowballstemmer scipy jupyter
 ```
+
+**Not included:** `data/data/s2026/corpus.jsonl` (the crawled pages), `results/s8/scored_s8.csv` and `results/live_demo/live_results.json` (both quote City page text). The notebook does not read the last two; `code/website_tools/build_recorded.py` needs `live_results.json`.
 
 **2. Supply the one missing file.** `data/data/s2026/corpus.jsonl` (the 1,714 crawled pages and forms) is not published, because the City's terms of use require its consent for reuse in other publications. The notebook stops at data loading without it (`FileNotFoundError`). An authorised user can rebuild it from the public website with the team's scripts in `code/data_building/`: `crawl_official_pages.py` (polite crawler, one request at a time), then `match_official_pages.py`, `build_dataset.py` and `build_shared_package.py`. These scripts were written for the team's working folder layout, so paths may need adjusting, and the rebuilt pages will differ from December 2026 because the site changes. **This rebuild path was not tested for this release.**
 
@@ -210,12 +212,12 @@ jupyter notebook Amtsbruecke_final.ipynb
 ### Checks done before publishing (24 December 2026)
 
 - Unit tests on the published files: `cd code/app && python -P -m pytest tests -q` → **22 passed, 12 skipped** (the skipped end-to-end tests need the search index).
-- Final notebook on the published files, clean environment, CPU: **stops at data loading without the corpus**; with the corpus file added it runs end to end (about 8 seconds), **0 errors, all 16 code-cell outputs identical** to the saved notebook.
+- Final notebook on the published files, clean environment, CPU: **stops at data loading without the corpus**; with the corpus file added it runs end to end, **0 errors**, and every result output is identical to the saved notebook (the architecture diagram was redrawn for the final configuration on 24 December 2026; no result changed).
 - Both notebooks are valid nbformat 4.5 files; no secrets, tokens, private paths or crawled page text in their outputs. The only e-mail addresses in the data are public City office addresses.
 
 ### Licence
 
-The team has not chosen a licence yet, so there is no LICENSE file: the code is public to read, but no reuse rights are granted beyond that until the team adds a licence. The data built from LHM-Dienstleistungen-QA keeps its MIT licence (`data/NOTICE.md`).
+The team has not chosen a licence yet, so there is **no LICENSE file**. Being able to view, clone or fork this repository on GitHub does **not** grant any right to reuse, modify or redistribute the code, notebooks or results; all rights stay with the three authors until the team adds a licence. The data built from LHM-Dienstleistungen-QA keeps its MIT licence (`data/NOTICE.md`).
 
 ## Limitations
 

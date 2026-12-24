@@ -1,12 +1,13 @@
 """Publish the app folder as a public Hugging Face ZeroGPU Space (uses the token saved by `huggingface_hub.login()`).
 
-    python -P tools/publish_space.py            # create or update NicolasBonilla/amtsbruecke
+    HF_SPACE_REPO=<your-hf-user>/amtsbruecke python -P tools/publish_space.py   # create or update that Space
 """
+import os
 from pathlib import Path
 
 from huggingface_hub import HfApi
 
-REPO = "NicolasBonilla/amtsbruecke"
+REPO = os.environ["HF_SPACE_REPO"]  # the Hugging Face Space to publish to, e.g. "<user>/amtsbruecke"
 HERE = Path(__file__).resolve().parents[1]
 
 api = HfApi()
