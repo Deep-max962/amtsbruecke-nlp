@@ -8,12 +8,6 @@
 
 > Student project. Not a service of the City of Munich. Always check the linked official page.
 
-**▶ 83-second explainer video**: the problem, a recorded example run, the measured results and the limits (no sound; all information is on screen).
-
-https://github.com/user-attachments/assets/dc40132e-a3c6-4914-a023-2e8789c76616
-
-<sub>If the player does not load, download the file: [media/Amtsbruecke_explainer.mp4](media/Amtsbruecke_explainer.mp4).</sub>
-
 > **About this repository:** it holds the team's final notebook, the source code (pipeline, Gradio app, experiment scripts, data-building scripts), the data package built from the City's MIT-licensed question set, and the stage results. Published with the agreement of all three team members. The crawled text of stadt.muenchen.de is **not** included (see "Running the notebooks"), so the notebook needs one rebuilt file before it runs end to end.
 
 ---
@@ -160,7 +154,6 @@ The other parts of the system, such as the question sets, the data collection, f
 | `code/website_tools/` | Scripts behind the figures on the project website |
 | `data/` | The data package (questions, relevance labels, MIT-licensed passages) and `nlp_eval.py`: loading, BM25, TF-IDF, dense search, fusion, metrics and paired bootstrap. See `data/NOTICE.md`. |
 | `results/` | The stage outputs that the notebook reads (CSV/JSON); two files that quote City page text are left out (see below) |
-| `media/` | The explainer video |
 
 ### The notebooks
 
@@ -193,7 +186,7 @@ My parts of the work are sections 2, 3 and 6 and their stage scripts (`s1`, `s2`
 pip install pandas numpy scikit-learn matplotlib snowballstemmer scipy jupyter
 ```
 
-**Not included:** `data/data/s2026/corpus.jsonl` (the crawled pages), `results/s8/scored_s8.csv` and `results/live_demo/live_results.json` (both quote City page text). The notebook does not read the last two; `code/website_tools/build_recorded.py` needs `live_results.json`.
+**Not included:** `data/data/s2026/corpus.jsonl` (the crawled pages), `results/s8/scored_s8.csv` and `results/live_demo/live_results.json` (both quote City page text). The notebook does not read the last two. Scripts that need them locally: `code/website_tools/build_recorded.py` (`live_results.json`), `code/website_tools/s8_full_comparison.py` and `results/chat_compare/select.py` (`scored_s8.csv`); `code/experiments/s8_generate_v2.py` creates `scored_s8.csv`.
 
 **2. Supply the one missing file.** `data/data/s2026/corpus.jsonl` (the 1,714 crawled pages and forms) is not published, because the City's terms of use require its consent for reuse in other publications. The notebook stops at data loading without it (`FileNotFoundError`). An authorised user can rebuild it from the public website with the team's scripts in `code/data_building/`: `crawl_official_pages.py` (polite crawler, one request at a time), then `match_official_pages.py`, `build_dataset.py` and `build_shared_package.py`. These scripts were written for the team's working folder layout, so paths may need adjusting, and the rebuilt pages will differ from December 2026 because the site changes. **This rebuild path was not tested for this release.**
 
@@ -242,5 +235,4 @@ The team has not chosen a licence yet, so there is **no LICENSE file**. Being ab
 - Course: Natural Language Processing, SRH University, Munich campus.
 - Open models: Qwen3-Embedding-0.6B, Qwen3-Reranker, Qwen3-1.7B (Apache 2.0), BGE-M3, OPUS-MT en-de (CC BY 4.0).
 - Questions: `it-at-m/LHM-Dienstleistungen-QA`, City of Munich (MIT licence).
-- Video: made separately from the team's original film; it quotes one sentence from the City page "Wohnsitzanmeldung" with credit, and uses only text and graphics created for it.
 - Page content © Landeshauptstadt München, used for non-commercial course research. Not affiliated with the City of Munich.
