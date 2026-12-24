@@ -1,6 +1,6 @@
 # Amtsbrücke: Ask in English, Answer from German
 
-**Ask about a Munich city service in English. Get a short English answer from the official German pages, with the German sentence that proves it.**
+**Ask about a Munich city service in English. Get a short English answer from the official German pages, with the German sentence that supports it.**
 
 3-member university team project · Natural Language Processing course · SRH University, Munich campus · December 2026
 
