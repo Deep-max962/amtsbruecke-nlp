@@ -4,7 +4,7 @@
 
 3-member university team project · Natural Language Processing course · SRH University, Munich campus · December 2026
 
-🌐 **Project website:** https://amtsbruecke.web.app
+🌐 **Project website:** https://amtsbruecke.web.app · 💼 **LinkedIn:** [Deepa Narayanaswamy](https://www.linkedin.com/in/deepa-narayanaswamy-351815249)
 
 > Student project. Not a service of the City of Munich. Always check the linked official page.
 
