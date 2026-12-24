@@ -16,12 +16,19 @@
 
 Munich's official city-service information (address registration, residence permits, fees, forms) is published on stadt.muenchen.de in German only. Many people who need it, such as international students, would rather ask in English. Keyword search cannot connect an English question to a German page, because the words do not match.
 
+## Objectives
+
+1. Find out which retrieval approach best connects English questions with German official documents: classical keyword search, translating the question first, multilingual embeddings, or a hybrid of them.
+2. Let the assistant hold back instead of inventing an answer when the documents do not support one.
+
 ## What the system does
 
 1. Takes a question in English.
 2. Finds the matching official German page or form.
 3. Writes a short English answer and quotes one German sentence from that page, with a link.
-4. If no page answers the question well enough, it does not guess: it says so and shows the closest official pages.
+4. If no page answers the question well enough, it does not guess: it shows the closest official pages instead.
+
+In the final configuration the relevance threshold is set strictly, so the app usually shows the three closest official pages first and offers a draft answer only on request, clearly marked as unchecked.
 
 ## Architecture and workflow
 
@@ -45,7 +52,7 @@ flowchart TD
 | Search | Seven ranked lists: three sentence encoders, each with the English and the German question, plus keyword search on the German | Qwen3-Embedding-0.6B, a Qwen3-Embedding-0.6B fine-tuned on the City's training questions, BGE-M3; BM25 with German Snowball stemming |
 | Fuse | The seven lists are merged so that pages ranked high by several searches rise to the top 30 | Reciprocal rank fusion (RRF) |
 | Rerank | A cross-encoder reads the question and each candidate page together and scores the match | Qwen3-Reranker (4B) |
-| Check 1 | If the best reranker score is below a threshold, the system abstains | Threshold chosen on development questions |
+| Check 1 | If the best reranker score is below a threshold, the system abstains and shows the closest pages | Threshold chosen on development questions |
 | Answer | A small decoder LLM reads only the best page and writes an English answer plus one German sentence | Qwen3-1.7B |
 | Check 2 | The quoted German sentence must occur on the page word for word, or no answer is shown | String matching |
 
@@ -80,7 +87,7 @@ Settings and thresholds were chosen on development questions, not on the test qu
 - **Baselines:** classical retrieval (TF-IDF, BM25) and zero-shot multilingual encoders, compared with translation, fusion, reranking and fine-tuning.
 - **Statistics:** bootstrap confidence intervals and significance tests, with Holm correction for multiple comparisons.
 - **Robustness tests** and an **error analysis** of the failures.
-- **Answer checks:** abstention on questions the site cannot answer and on off-topic questions, and a blind comparison of answers with general-purpose chatbots.
+- **Answer checks:** abstention on questions the site cannot answer and on off-topic questions, and a small blind comparison (20 questions) of answers with general-purpose chatbots.
 
 ## My contribution
 
@@ -96,6 +103,10 @@ The other parts of the system, such as the question sets, the data collection, f
 
 ## Limitations
 
+- The English test questions are machine translations of the City's German questions; questions written by real users may be harder.
+- The round-2 settings were chosen on development questions, but the round-2 design was made after the first test results.
+- On the whole site, no threshold kept wrong answers under 10 % on development questions, so the app shows pages first and marks drafts as unchecked.
+- The chatbot comparison is small (20 questions) and was graded by one AI model.
 - The pages were collected in December 2026. Fees, deadlines and opening hours can change.
 - A verified quote proves the evidence exists, not that the English answer is perfect.
 - The system only knows what the City's service pages say. It gives no legal advice.
